@@ -1,0 +1,80 @@
+{
+  "name": "sdms-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SDMS | Smart Discount Management System — Shop Smart. Save More.",
+  "main": "desktop/electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test:roles": "node --test tests/role-access.test.cjs",
+    "test:chatbot": "node --test tests/chatbot.test.cjs",
+    "test:mock": "node --test tests/mock-data.test.cjs",
+    "test:responsive": "set ELECTRON_RUN_AS_NODE=&& electron tests/responsive.electron.cjs",
+    "electron": "node desktop/electron/launch.cjs",
+    "frontend:dev": "vite --host 127.0.0.1",
+    "backend:dev": "node backend/src/index.cjs",
+    "desktop:dev": "concurrently -k \"node backend/src/index.cjs\" \"vite --host 127.0.0.1\" \"wait-on tcp:4000 http://127.0.0.1:5173 && node desktop/electron/launch.cjs\"",
+    "dist:win": "npm run build && electron-builder --win nsis",
+    "api": "node backend/src/index.cjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "libphonenumber-js": "^1.11.20",
+    "lucide-react": "^0.468.0",
+    "oracledb": "^26.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^45.6.1",
+    "electron-builder": "^25.1.8",
+    "vite": "^6.0.5",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "com.sdms.desktop",
+    "productName": "SDMS | Smart Discount Management System",
+    "directories": {
+      "output": "release",
+      "buildResources": "desktop/electron/assets"
+    },
+    "files": [
+      "dist/**/*",
+      "desktop/electron/**/*",
+      "!backend/**/*",
+      "!node_modules/oracledb/**/*",
+      "!node_modules/express/**/*",
+      "!node_modules/dotenv/**/*",
+      "!node_modules/bcryptjs/**/*",
+      "!node_modules/jsonwebtoken/**/*",
+      "!node_modules/libphonenumber-js/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "desktop/electron/assets/sdms.ico",
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "installerIcon": "desktop/electron/assets/sdms.ico",
+      "uninstallerIcon": "desktop/electron/assets/sdms.ico",
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}

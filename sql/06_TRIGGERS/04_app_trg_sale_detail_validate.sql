@@ -1,0 +1,19 @@
+-- Actual SMARTDISCOUNT.XEPDB1 DDL extracted with DBMS_METADATA.GET_DDL.
+-- Trigger: APP_TRG_SALE_DETAIL_VALIDATE; table: APP_SALE_DETAILS; timing: BEFORE EACH ROW; event: INSERT OR UPDATE.
+-- Enabled status: ENABLED; compilation status: VALID; USER_ERRORS rows: 0.
+-- Purpose: APP_TRG_SALE_DETAIL_VALIDATE BEFORE INSERT OR UPDATE ON APP_SALE_DETAILS FOR EACH ROW
+-- Source extraction is documentation only; do not execute without a separate reviewed deployment approval.
+CREATE OR REPLACE EDITIONABLE TRIGGER "SMARTDISCOUNT"."APP_TRG_SALE_DETAIL_VALIDATE" 
+BEFORE INSERT OR UPDATE ON APP_SALE_DETAILS
+FOR EACH ROW
+BEGIN
+  -- Keep each stored line subtotal tied to its saved quantity and unit price.
+  IF :NEW.QUANTITY IS NULL OR :NEW.QUANTITY <= 0
+     OR :NEW.UNIT_PRICE IS NULL OR :NEW.UNIT_PRICE < 0
+     OR :NEW.LINE_SUBTOTAL IS NULL
+     OR :NEW.LINE_SUBTOTAL <> ROUND(:NEW.QUANTITY * :NEW.UNIT_PRICE, 2) THEN
+    RAISE_APPLICATION_ERROR(-20061, 'Sale line subtotal must equal quantity multiplied by unit price.');
+  END IF;
+END;
+/
+ALTER TRIGGER "SMARTDISCOUNT"."APP_TRG_SALE_DETAIL_VALIDATE" ENABLE;

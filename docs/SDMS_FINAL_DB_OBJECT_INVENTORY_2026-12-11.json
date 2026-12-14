@@ -1,0 +1,3610 @@
+﻿{
+  "readOnly": true,
+  "objects": [
+    {
+      "OBJECT_NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "OBJECT_TYPE": "FUNCTION",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "OBJECT_TYPE": "FUNCTION",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "OBJECT_TYPE": "FUNCTION",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "OBJECT_TYPE": "FUNCTION",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_AUDIT_ACTOR",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_AUDIT_EVENT",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_CUSTOMER_CONTACT",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_CUSTOMER_LOCATION",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_CUSTOMER_NAME",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_DETAILS_PRODUCT",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_DETAILS_SALE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_DISCOUNT_SALE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_EXCLUSION_PRODUCT",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_MAP_RUN",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_MEM_CUSTOMER",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_MEM_SHOP",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_MOVEMENT_PRODUCT",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_MOVEMENT_REFERENCE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_MOVEMENT_SHOP",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_NOTIFICATION_RECIPIENT",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_NOTIFICATION_SHOP",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_PRODUCT_CATEGORY",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_PRODUCT_NAME",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_PRODUCT_SHOP_STATUS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_RULESET_SCOPE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_RULES_SET",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_SALES_CASHIER",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_SALES_CUSTOMER",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_SALES_DATE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_SALES_SHOP_DATE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_SALES_SOURCE_ID",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_IX_SUPPLIER_NAME",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_AUDIT",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_CATEGORIES",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_CUSTOMERS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_DISCOUNT_APPS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_MEMBERSHIPS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_MIGRATION_MAP",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_MIGRATION_RUNS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_NOTIFICATIONS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_PAYMENTS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_PRODUCTS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_RULES",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_RULE_EXCLUSIONS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_RULE_SETS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_SALES",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_SALE_DETAILS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_SETTINGS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_STOCK_MOVEMENTS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PK_SUPPLIERS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_CATEGORY_NAME",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_CUSTOMER_CODE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_MAP_SOURCE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_MAP_TARGET",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_MEMBERSHIP_NO",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_PAYMENT_SALE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_PRODUCT_BARCODE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_PRODUCT_ID_SHOP",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_PRODUCT_SKU",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_RULE_EXCLUSION",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_RULE_SEQUENCE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_SALE_TX",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_UQ_SUPPLIER_CODE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "IDX_BASKETS_HOUSEHOLD",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "IDX_BASKETS_STORE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "IDX_BASKET_LINES_PRODUCT",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "IDX_CAMPAIGN_HH_HOUSEHOLD",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "IDX_CAUSAL_STORE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "IDX_COUPONS_CAMPAIGN",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "IDX_COUPON_PRODUCTS_PRODUCT",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "IDX_COUPON_REDEMPTIONS_COUPON",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "IX_SDMS_CUSTOMERS_NAME",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "IX_SDMS_CUSTOMERS_PHONE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "IX_SDMS_USERS_ROLE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "IX_SDMS_USERS_SHOP",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PK_SDMS_BASKET_LINES",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PK_SDMS_CAMPAIGN_HH",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PK_SDMS_CAUSAL_PROMOTIONS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PK_SDMS_COUPONS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PK_SDMS_COUPON_PRODUCTS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PK_SDMS_COUPON_REDEMPTIONS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PK_SDMS_CUSTOMERS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PK_SDMS_ROLES",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PK_SDMS_SHOPS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PK_SDMS_USERS",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SYS_C008570",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SYS_C008571",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SYS_C008572",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SYS_C008574",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SYS_C008587",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SYS_IL0000077080C00007$$",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "UQ_SDMS_ROLES_CODE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "UQ_SDMS_SHOPS_CODE",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "UX_SDMS_USERS_USERNAME",
+      "OBJECT_TYPE": "INDEX",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SYS_LOB0000077080C00007$$",
+      "OBJECT_TYPE": "LOB",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PKG_SDMS_STAGING",
+      "OBJECT_TYPE": "PACKAGE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PKG_SDMS_SALES",
+      "OBJECT_TYPE": "PACKAGE BODY",
+      "STATUS": "INVALID"
+    },
+    {
+      "OBJECT_NAME": "PKG_SDMS_STAGING",
+      "OBJECT_TYPE": "PACKAGE BODY",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PR_VALIDATE_STAGING_DATA",
+      "OBJECT_TYPE": "PROCEDURE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_AUDIT",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_CATEGORY",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_CUSTOMER",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_DISCOUNT_APP",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_MEMBERSHIP",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_MIGRATION_MAP",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_MIGRATION_RUN",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_NOTIFICATION",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_PAYMENT",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_PRODUCT",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_RULE",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_RULE_EXCLUSION",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_RULE_SET",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_SALE",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_SALE_DETAIL",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_STOCK_MOVEMENT",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SEQ_SUPPLIER",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "ISEQ$$_76504",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "ISEQ$$_76508",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "ISEQ$$_76512",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SEQ_CAUSAL_PROMOTION_ID",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SEQ_SDMS_CUSTOMERS",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_AUDIT_LOG",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_CATEGORIES",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_CUSTOMERS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_DISCOUNT_APPLICATIONS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_DISCOUNT_RULES",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_DISCOUNT_RULE_EXCLUSIONS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_DISCOUNT_RULE_SETS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_MEMBERSHIPS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_MIGRATION_ID_MAP",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_MIGRATION_RUNS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_NOTIFICATIONS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PAYMENTS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_PRODUCTS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SALES",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SALE_DETAILS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_STOCK_MOVEMENTS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SUPPLIERS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "APP_SYSTEM_SETTINGS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_BASKETS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_BASKET_LINES",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_CAMPAIGNS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_CAUSAL_PROMOTIONS_BKP",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_COUPONS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_COUPON_PRODUCTS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_CUSTOMERS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_HOUSEHOLDS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_PRODUCTS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_ROLES",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_SHOPS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_STORES",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_USERS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_ZERO_LINES_BACKUP",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_CAMPAIGN_DESC",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_CAMPAIGN_TABLE",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_CAUSAL_DATA",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_COUPON",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_COUPON_REDEMPT",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_HH_DEMOGRAPHIC",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_PRODUCT",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_TRANSACTION_DATA",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    }
+  ],
+  "errors": [
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 1,
+      "POSITION": 14,
+      "TEXT": "PLS-00201: identifier 'PKG_SDMS_SALES' must be declared"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 1,
+      "POSITION": 14,
+      "TEXT": "PLS-00304: cannot compile body of 'PKG_SDMS_SALES' without its specification"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 0,
+      "POSITION": 0,
+      "TEXT": "PL/SQL: Compilation unit analysis terminated"
+    }
+  ],
+  "plsqlSource": [
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 1,
+      "TEXT": "FUNCTION FN_APPROVED_MEMBERSHIP_RATE (\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 2,
+      "TEXT": "  p_completed_months IN PLS_INTEGER\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 3,
+      "TEXT": ") RETURN NUMBER DETERMINISTIC\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 4,
+      "TEXT": "IS\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 5,
+      "TEXT": "BEGIN\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 6,
+      "TEXT": "  IF p_completed_months IS NULL OR p_completed_months < 0 THEN\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 7,
+      "TEXT": "    RAISE_APPLICATION_ERROR(-20006, 'Completed membership months must be zero or greater.');\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 8,
+      "TEXT": "  ELSIF p_completed_months <= 5 THEN\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 9,
+      "TEXT": "    RETURN 0;\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 10,
+      "TEXT": "  ELSIF p_completed_months <= 11 THEN\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 11,
+      "TEXT": "    RETURN 1;\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 12,
+      "TEXT": "  ELSIF p_completed_months <= 23 THEN\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 13,
+      "TEXT": "    RETURN 2;\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 14,
+      "TEXT": "  ELSIF p_completed_months <= 35 THEN\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 15,
+      "TEXT": "    RETURN 3;\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 16,
+      "TEXT": "  ELSE\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 17,
+      "TEXT": "    RETURN 4;\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 18,
+      "TEXT": "  END IF;\n"
+    },
+    {
+      "NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "TYPE": "FUNCTION",
+      "LINE": 19,
+      "TEXT": "END FN_APPROVED_MEMBERSHIP_RATE;"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 1,
+      "TEXT": "FUNCTION FN_CALCULATE_DISCOUNT_AMOUNT (\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 2,
+      "TEXT": "  p_eligible_subtotal IN NUMBER,\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 3,
+      "TEXT": "  p_discount_percent IN NUMBER\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 4,
+      "TEXT": ") RETURN NUMBER DETERMINISTIC\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 5,
+      "TEXT": "IS\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 6,
+      "TEXT": "BEGIN\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 7,
+      "TEXT": "  IF p_eligible_subtotal IS NULL OR p_eligible_subtotal < 0 THEN\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 8,
+      "TEXT": "    RAISE_APPLICATION_ERROR(-20002, 'Eligible subtotal must be zero or greater.');\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 9,
+      "TEXT": "  END IF;\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 10,
+      "TEXT": "  IF p_discount_percent IS NULL OR p_discount_percent < 0 OR p_discount_percent > 100 THEN\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 11,
+      "TEXT": "    RAISE_APPLICATION_ERROR(-20003, 'Discount percent must be between 0 and 100.');\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 12,
+      "TEXT": "  END IF;\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 13,
+      "TEXT": "  RETURN ROUND(p_eligible_subtotal * p_discount_percent / 100, 2);\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "TYPE": "FUNCTION",
+      "LINE": 14,
+      "TEXT": "END FN_CALCULATE_DISCOUNT_AMOUNT;"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 1,
+      "TEXT": "FUNCTION FN_CALCULATE_FINAL_TOTAL (\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 2,
+      "TEXT": "  p_subtotal IN NUMBER,\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 3,
+      "TEXT": "  p_discount_amount IN NUMBER\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 4,
+      "TEXT": ") RETURN NUMBER DETERMINISTIC\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 5,
+      "TEXT": "IS\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 6,
+      "TEXT": "BEGIN\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 7,
+      "TEXT": "  IF p_subtotal IS NULL OR p_subtotal < 0 THEN\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 8,
+      "TEXT": "    RAISE_APPLICATION_ERROR(-20004, 'Subtotal must be zero or greater.');\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 9,
+      "TEXT": "  END IF;\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 10,
+      "TEXT": "  IF p_discount_amount IS NULL OR p_discount_amount < 0 OR p_discount_amount > p_subtotal THEN\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 11,
+      "TEXT": "    RAISE_APPLICATION_ERROR(-20005, 'Discount must be between zero and the subtotal.');\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 12,
+      "TEXT": "  END IF;\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 13,
+      "TEXT": "  RETURN ROUND(p_subtotal - p_discount_amount, 2);\n"
+    },
+    {
+      "NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "TYPE": "FUNCTION",
+      "LINE": 14,
+      "TEXT": "END FN_CALCULATE_FINAL_TOTAL;"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 1,
+      "TEXT": "FUNCTION FN_COMPLETED_MEMBERSHIP_MONTHS (\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 2,
+      "TEXT": "  p_start_date IN DATE,\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 3,
+      "TEXT": "  p_as_of_date IN DATE DEFAULT TRUNC(SYSDATE)\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 4,
+      "TEXT": ") RETURN PLS_INTEGER\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 5,
+      "TEXT": "IS\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 6,
+      "TEXT": "  l_start DATE := TRUNC(p_start_date);\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 7,
+      "TEXT": "  l_as_of DATE := TRUNC(NVL(p_as_of_date, SYSDATE));\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 8,
+      "TEXT": "  l_months PLS_INTEGER;\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 9,
+      "TEXT": "BEGIN\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 10,
+      "TEXT": "  IF p_start_date IS NULL THEN\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 11,
+      "TEXT": "    RETURN NULL;\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 12,
+      "TEXT": "  END IF;\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 13,
+      "TEXT": "  IF l_start > l_as_of THEN\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 14,
+      "TEXT": "    RETURN 0;\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 15,
+      "TEXT": "  END IF;\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 16,
+      "TEXT": "\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 17,
+      "TEXT": "  l_months := (EXTRACT(YEAR FROM l_as_of) - EXTRACT(YEAR FROM l_start)) * 12\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 18,
+      "TEXT": "              + EXTRACT(MONTH FROM l_as_of) - EXTRACT(MONTH FROM l_start);\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 19,
+      "TEXT": "  IF ADD_MONTHS(l_start, l_months) > l_as_of THEN\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 20,
+      "TEXT": "    l_months := l_months - 1;\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 21,
+      "TEXT": "  END IF;\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 22,
+      "TEXT": "  RETURN GREATEST(l_months, 0);\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 23,
+      "TEXT": "EXCEPTION\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 24,
+      "TEXT": "  WHEN VALUE_ERROR THEN\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 25,
+      "TEXT": "    RAISE_APPLICATION_ERROR(-20001, 'Invalid membership date input.');\n"
+    },
+    {
+      "NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "TYPE": "FUNCTION",
+      "LINE": 26,
+      "TEXT": "END FN_COMPLETED_MEMBERSHIP_MONTHS;"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 1,
+      "TEXT": "PACKAGE BODY PKG_SDMS_SALES AS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 2,
+      "TEXT": "  PROCEDURE PROCESS_SALE(\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 3,
+      "TEXT": "    p_shop_id IN NUMBER,p_actor_user_id IN NUMBER,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 4,
+      "TEXT": "    p_client_transaction_id IN VARCHAR2,p_request_hash IN CHAR,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 5,
+      "TEXT": "    p_customer_id IN NUMBER,p_payment_method IN VARCHAR2,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 6,
+      "TEXT": "    p_amount_received IN NUMBER,p_items_json IN CLOB,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 7,
+      "TEXT": "    p_sale_id OUT NUMBER,p_receipt_number OUT VARCHAR2,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 8,
+      "TEXT": "    p_subtotal OUT NUMBER,p_discount_amount OUT NUMBER,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 9,
+      "TEXT": "    p_total_amount OUT NUMBER,p_change_amount OUT NUMBER,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 10,
+      "TEXT": "    p_currency_code OUT CHAR,p_discount_percent OUT NUMBER,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 11,
+      "TEXT": "    p_membership_months OUT PLS_INTEGER\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 12,
+      "TEXT": "  ) IS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 13,
+      "TEXT": "    CURSOR c_items IS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 14,
+      "TEXT": "      SELECT PRODUCT_ID,SUM(QUANTITY) QUANTITY\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 15,
+      "TEXT": "        FROM JSON_TABLE(p_items_json,'$[*]' COLUMNS(\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 16,
+      "TEXT": "          PRODUCT_ID NUMBER PATH '$.productId' ERROR ON ERROR,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 17,
+      "TEXT": "          QUANTITY NUMBER PATH '$.quantity' ERROR ON ERROR))\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 18,
+      "TEXT": "       GROUP BY PRODUCT_ID ORDER BY PRODUCT_ID;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 19,
+      "TEXT": "    l_role VARCHAR2(30);l_actor_shop NUMBER;l_actor_status VARCHAR2(10);l_shop_status VARCHAR2(10);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 20,
+      "TEXT": "    l_currency VARCHAR2(3);l_existing_hash CHAR(64);l_customer_status VARCHAR2(10);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 21,
+      "TEXT": "    l_product_name VARCHAR2(200);l_unit_price NUMBER;l_stock NUMBER;l_track CHAR(1);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 22,
+      "TEXT": "    l_line_subtotal NUMBER;l_line_discount NUMBER;l_line_total NUMBER;l_excluded NUMBER;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 23,
+      "TEXT": "    l_membership_id NUMBER;l_membership_start DATE;l_membership_end DATE;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 24,
+      "TEXT": "    l_rule_id NUMBER;l_rule_set_id NUMBER;l_discount_type VARCHAR2(12);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 25,
+      "TEXT": "    l_line_count NUMBER:=0;l_received NUMBER;l_sale_date DATE:=SYSDATE;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 26,
+      "TEXT": "    l_request_hash CHAR(64):=UPPER(TRIM(p_request_hash));\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 27,
+      "TEXT": "  BEGIN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 28,
+      "TEXT": "    SAVEPOINT sdms_process_sale;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 29,
+      "TEXT": "    IF p_shop_id IS NULL OR p_actor_user_id IS NULL OR p_client_transaction_id IS NULL\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 30,
+      "TEXT": "       OR LENGTH(p_client_transaction_id)>80 OR NOT REGEXP_LIKE(l_request_hash,'^[0-9A-F]{64}$')\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 31,
+      "TEXT": "       OR p_payment_method NOT IN ('Cash','Card','Mobile Money')\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 32,
+      "TEXT": "       OR p_amount_received IS NULL OR p_amount_received<0 OR p_items_json IS NULL THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 33,
+      "TEXT": "      RAISE_APPLICATION_ERROR(-20301,'Sale request is incomplete or invalid.');\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 34,
+      "TEXT": "    END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 35,
+      "TEXT": "    SELECT R.ROLE_CODE,U.SHOP_ID,U.STATUS,S.STATUS INTO l_role,l_actor_shop,l_actor_status,l_shop_status\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 36,
+      "TEXT": "      FROM SDMS_USERS U JOIN SDMS_ROLES R ON R.ROLE_ID=U.ROLE_ID\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 37,
+      "TEXT": "      JOIN SDMS_SHOPS S ON S.SHOP_ID=U.SHOP_ID WHERE U.USER_ID=p_actor_user_id;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 38,
+      "TEXT": "    IF l_actor_status<>'ACTIVE' OR l_shop_status<>'ACTIVE' OR l_role NOT IN ('SHOP_MANAGER','CASHIER')\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 39,
+      "TEXT": "       OR l_actor_shop<>p_shop_id THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 40,
+      "TEXT": "      RAISE_APPLICATION_ERROR(-20302,'Sale actor is not authorized for this active shop.');\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 41,
+      "TEXT": "    END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 42,
+      "TEXT": "\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 43,
+      "TEXT": "    BEGIN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 44,
+      "TEXT": "      SELECT SALE_ID,RECEIPT_NUMBER,SUBTOTAL,DISCOUNT_AMOUNT,TOTAL_AMOUNT,CHANGE_AMOUNT,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 45,
+      "TEXT": "             CURRENCY_CODE,APPLIED_DISCOUNT_PERCENT,MEMBERSHIP_MONTHS,REQUEST_HASH\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 46,
+      "TEXT": "        INTO p_sale_id,p_receipt_number,p_subtotal,p_discount_amount,p_total_amount,p_change_amount,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 47,
+      "TEXT": "             p_currency_code,p_discount_percent,p_membership_months,l_existing_hash\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 48,
+      "TEXT": "        FROM SDMS_SALES WHERE SHOP_ID=p_shop_id AND CLIENT_TRANSACTION_ID=p_client_transaction_id;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 49,
+      "TEXT": "      IF l_existing_hash<>l_request_hash THEN RAISE_APPLICATION_ERROR(-20303,'Sale retry key was reused for a different request.'); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 50,
+      "TEXT": "      RETURN;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 51,
+      "TEXT": "    EXCEPTION WHEN NO_DATA_FOUND THEN NULL;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 52,
+      "TEXT": "    END;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 53,
+      "TEXT": "\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 54,
+      "TEXT": "    SELECT DBMS_LOB.SUBSTR(SETTING_VALUE,3,1) INTO l_currency\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 55,
+      "TEXT": "      FROM SDMS_SYSTEM_SETTINGS WHERE SETTING_KEY='OPERATIONAL_CURRENCY_CODE';\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 56,
+      "TEXT": "    IF l_currency IS NULL OR LENGTH(l_currency)<>3 OR l_currency<>UPPER(l_currency) THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 57,
+      "TEXT": "      RAISE_APPLICATION_ERROR(-20304,'Operational currency setting is missing or invalid.');\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 58,
+      "TEXT": "    END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 59,
+      "TEXT": "\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 60,
+      "TEXT": "    IF p_customer_id IS NOT NULL THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 61,
+      "TEXT": "      SELECT STATUS INTO l_customer_status FROM SDMS_CUSTOMERS WHERE CUSTOMER_ID=p_customer_id;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 62,
+      "TEXT": "      IF l_customer_status<>'ACTIVE' THEN RAISE_APPLICATION_ERROR(-20305,'Selected customer is inactive.'); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 63,
+      "TEXT": "      PKG_SDMS_MEMBERSHIP.GET_ACTIVE_MEMBERSHIP(p_customer_id,p_shop_id,l_sale_date,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 64,
+      "TEXT": "        l_membership_id,l_membership_start,l_membership_end,p_membership_months);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 65,
+      "TEXT": "      IF l_membership_id IS NOT NULL THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 66,
+      "TEXT": "        PKG_SDMS_DISCOUNT.GET_MEMBERSHIP_RATE(p_shop_id,p_membership_months,l_sale_date,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 67,
+      "TEXT": "          p_discount_percent,l_rule_id,l_rule_set_id);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 68,
+      "TEXT": "        l_discount_type:='MEMBERSHIP';\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 69,
+      "TEXT": "      END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 70,
+      "TEXT": "    END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 71,
+      "TEXT": "    p_discount_percent:=NVL(p_discount_percent,0);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 72,
+      "TEXT": "    p_subtotal:=0;p_discount_amount:=0;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 73,
+      "TEXT": "\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 74,
+      "TEXT": "    -- Lock every distinct catalog row in ascending product order before totals or stock changes.\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 75,
+      "TEXT": "    FOR i IN c_items LOOP\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 76,
+      "TEXT": "      l_line_count:=l_line_count+1;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 77,
+      "TEXT": "      IF i.PRODUCT_ID IS NULL OR i.QUANTITY IS NULL OR i.QUANTITY<=0 THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 78,
+      "TEXT": "        RAISE_APPLICATION_ERROR(-20306,'Sale lines require a product and positive quantity.');\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 79,
+      "TEXT": "      END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 80,
+      "TEXT": "      BEGIN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 81,
+      "TEXT": "        SELECT PRODUCT_NAME,UNIT_PRICE,TRACK_INVENTORY,STOCK_QUANTITY\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 82,
+      "TEXT": "          INTO l_product_name,l_unit_price,l_track,l_stock\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 83,
+      "TEXT": "          FROM SDMS_PRODUCT_CATALOG\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 84,
+      "TEXT": "         WHERE CATALOG_PRODUCT_ID=i.PRODUCT_ID AND SHOP_ID=p_shop_id AND STATUS='ACTIVE'\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 85,
+      "TEXT": "         FOR UPDATE;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 86,
+      "TEXT": "      EXCEPTION WHEN NO_DATA_FOUND THEN RAISE_APPLICATION_ERROR(-20307,'A product is not active in the authenticated shop.');\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 87,
+      "TEXT": "      END;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 88,
+      "TEXT": "      IF l_unit_price<=0 THEN RAISE_APPLICATION_ERROR(-20308,'Sellable product price must be positive.'); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 89,
+      "TEXT": "      IF l_track='Y' AND (l_stock IS NULL OR i.QUANTITY>l_stock) THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 90,
+      "TEXT": "        RAISE_APPLICATION_ERROR(-20309,'Insufficient tracked inventory for a selected product.');\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 91,
+      "TEXT": "      END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 92,
+      "TEXT": "      p_subtotal:=p_subtotal+ROUND(l_unit_price*i.QUANTITY,2);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 93,
+      "TEXT": "      IF l_line_count>100 THEN RAISE_APPLICATION_ERROR(-20310,'A sale cannot exceed 100 distinct items.'); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 94,
+      "TEXT": "    END LOOP;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 95,
+      "TEXT": "    IF l_line_count=0 THEN RAISE_APPLICATION_ERROR(-20311,'A sale requires at least one item.'); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 96,
+      "TEXT": "    p_subtotal:=ROUND(p_subtotal,2);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 97,
+      "TEXT": "\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 98,
+      "TEXT": "    -- Compute discount and final line amounts from locked database prices and rule provenance.\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 99,
+      "TEXT": "    FOR i IN c_items LOOP\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 100,
+      "TEXT": "      SELECT PRODUCT_NAME,UNIT_PRICE INTO l_product_name,l_unit_price\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 101,
+      "TEXT": "        FROM SDMS_PRODUCT_CATALOG WHERE CATALOG_PRODUCT_ID=i.PRODUCT_ID AND SHOP_ID=p_shop_id;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 102,
+      "TEXT": "      l_line_subtotal:=ROUND(l_unit_price*i.QUANTITY,2);l_line_discount:=0;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 103,
+      "TEXT": "      IF l_rule_id IS NOT NULL THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 104,
+      "TEXT": "        SELECT COUNT(*) INTO l_excluded FROM SDMS_DISCOUNT_RULE_EXCLUSIONS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 105,
+      "TEXT": "         WHERE RULE_ID=l_rule_id AND CATALOG_PRODUCT_ID=i.PRODUCT_ID;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 106,
+      "TEXT": "        IF l_excluded=0 THEN l_line_discount:=FN_CALCULATE_DISCOUNT_AMOUNT(l_line_subtotal,p_discount_percent); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 107,
+      "TEXT": "      END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 108,
+      "TEXT": "      p_discount_amount:=p_discount_amount+l_line_discount;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 109,
+      "TEXT": "    END LOOP;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 110,
+      "TEXT": "    p_discount_amount:=ROUND(p_discount_amount,2);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 111,
+      "TEXT": "    p_total_amount:=FN_CALCULATE_FINAL_TOTAL(p_subtotal,p_discount_amount);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 112,
+      "TEXT": "    IF p_payment_method='Cash' THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 113,
+      "TEXT": "      IF p_amount_received<p_total_amount THEN RAISE_APPLICATION_ERROR(-20312,'Cash received is less than the amount due.'); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 114,
+      "TEXT": "      p_change_amount:=ROUND(p_amount_received-p_total_amount,2);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 115,
+      "TEXT": "    ELSE\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 116,
+      "TEXT": "      IF ABS(p_amount_received-p_total_amount)>0.009 THEN RAISE_APPLICATION_ERROR(-20313,'Electronic payment must equal the amount due.'); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 117,
+      "TEXT": "      p_change_amount:=0;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 118,
+      "TEXT": "    END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 119,
+      "TEXT": "    p_currency_code:=l_currency;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 120,
+      "TEXT": "\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 121,
+      "TEXT": "    p_receipt_number:='SD-'||TO_CHAR(p_shop_id)||'-'||SUBSTR(RAWTOHEX(SYS_GUID()),1,20);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 122,
+      "TEXT": "    INSERT INTO SDMS_SALES(RECEIPT_NUMBER,CLIENT_TRANSACTION_ID,REQUEST_HASH,SALE_DATE,SHOP_ID,CUSTOMER_ID,CASHIER_USER_ID,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 123,
+      "TEXT": "      STATUS,SUBTOTAL,DISCOUNT_AMOUNT,TOTAL_AMOUNT,CURRENCY_CODE,PAYMENT_METHOD,AMOUNT_RECEIVED,CHANGE_AMOUNT,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 124,
+      "TEXT": "      DISCOUNT_TYPE,MEMBERSHIP_MONTHS,APPLIED_DISCOUNT_PERCENT,DISCOUNT_RULE_ID,RULE_SET_ID)\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 125,
+      "TEXT": "    VALUES(p_receipt_number,p_client_transaction_id,l_request_hash,SYSTIMESTAMP,p_shop_id,p_customer_id,p_actor_user_id,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 126,
+      "TEXT": "      'COMPLETED',p_subtotal,p_discount_amount,p_total_amount,l_currency,p_payment_method,p_amount_received,p_change_amount,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 127,
+      "TEXT": "      l_discount_type,p_membership_months,CASE WHEN l_rule_id IS NOT NULL THEN p_discount_percent END,l_rule_id,l_rule_set_id)\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 128,
+      "TEXT": "    RETURNING SALE_ID INTO p_sale_id;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 129,
+      "TEXT": "\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 130,
+      "TEXT": "    FOR i IN c_items LOOP\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 131,
+      "TEXT": "      SELECT PRODUCT_NAME,UNIT_PRICE,TRACK_INVENTORY INTO l_product_name,l_unit_price,l_track\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 132,
+      "TEXT": "        FROM SDMS_PRODUCT_CATALOG WHERE CATALOG_PRODUCT_ID=i.PRODUCT_ID AND SHOP_ID=p_shop_id;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 133,
+      "TEXT": "      l_line_subtotal:=ROUND(l_unit_price*i.QUANTITY,2);l_line_discount:=0;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 134,
+      "TEXT": "      IF l_rule_id IS NOT NULL THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 135,
+      "TEXT": "        SELECT COUNT(*) INTO l_excluded FROM SDMS_DISCOUNT_RULE_EXCLUSIONS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 136,
+      "TEXT": "         WHERE RULE_ID=l_rule_id AND CATALOG_PRODUCT_ID=i.PRODUCT_ID;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 137,
+      "TEXT": "        IF l_excluded=0 THEN l_line_discount:=FN_CALCULATE_DISCOUNT_AMOUNT(l_line_subtotal,p_discount_percent); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 138,
+      "TEXT": "      END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 139,
+      "TEXT": "      l_line_total:=FN_CALCULATE_FINAL_TOTAL(l_line_subtotal,l_line_discount);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 140,
+      "TEXT": "      INSERT INTO SDMS_SALE_DETAILS(SALE_ID,CATALOG_PRODUCT_ID,PRODUCT_NAME_SNAPSHOT,QUANTITY,UNIT_PRICE,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 141,
+      "TEXT": "        LINE_SUBTOTAL,DISCOUNT_AMOUNT,DISCOUNT_PERCENT,DISCOUNT_RULE_ID,RULE_SET_ID,LINE_TOTAL)\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 142,
+      "TEXT": "      VALUES(p_sale_id,i.PRODUCT_ID,l_product_name,i.QUANTITY,l_unit_price,l_line_subtotal,l_line_discount,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 143,
+      "TEXT": "        CASE WHEN l_rule_id IS NOT NULL AND l_excluded=0 THEN p_discount_percent END,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 144,
+      "TEXT": "        CASE WHEN l_rule_id IS NOT NULL AND l_excluded=0 THEN l_rule_id END,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 145,
+      "TEXT": "        CASE WHEN l_rule_id IS NOT NULL AND l_excluded=0 THEN l_rule_set_id END,l_line_total);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 146,
+      "TEXT": "      IF l_track='Y' THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 147,
+      "TEXT": "        UPDATE SDMS_PRODUCT_CATALOG SET STOCK_QUANTITY=STOCK_QUANTITY-i.QUANTITY,UPDATED_AT=SYSTIMESTAMP\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 148,
+      "TEXT": "         WHERE CATALOG_PRODUCT_ID=i.PRODUCT_ID AND SHOP_ID=p_shop_id;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 149,
+      "TEXT": "      END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 150,
+      "TEXT": "    END LOOP;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 151,
+      "TEXT": "\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 152,
+      "TEXT": "    INSERT INTO SDMS_AUDIT_LOG(ACTOR_USER_ID,ACTION_CODE,TABLE_NAME,ROW_KEY,NEW_VALUES)\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 153,
+      "TEXT": "    VALUES(p_actor_user_id,'SALE','SDMS_SALES',TO_CHAR(p_sale_id),\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 154,
+      "TEXT": "      JSON_OBJECT('RECEIPT_NUMBER' VALUE p_receipt_number,'SHOP_ID' VALUE p_shop_id,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 155,
+      "TEXT": "        'SUBTOTAL' VALUE p_subtotal,'DISCOUNT_AMOUNT' VALUE p_discount_amount,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 156,
+      "TEXT": "        'TOTAL_AMOUNT' VALUE p_total_amount,'CURRENCY_CODE' VALUE l_currency RETURNING CLOB));\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 157,
+      "TEXT": "  EXCEPTION\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 158,
+      "TEXT": "    WHEN DUP_VAL_ON_INDEX THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 159,
+      "TEXT": "      ROLLBACK TO sdms_process_sale;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 160,
+      "TEXT": "      BEGIN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 161,
+      "TEXT": "        SELECT SALE_ID,RECEIPT_NUMBER,SUBTOTAL,DISCOUNT_AMOUNT,TOTAL_AMOUNT,CHANGE_AMOUNT,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 162,
+      "TEXT": "               CURRENCY_CODE,APPLIED_DISCOUNT_PERCENT,MEMBERSHIP_MONTHS,REQUEST_HASH\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 163,
+      "TEXT": "          INTO p_sale_id,p_receipt_number,p_subtotal,p_discount_amount,p_total_amount,p_change_amount,\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 164,
+      "TEXT": "               p_currency_code,p_discount_percent,p_membership_months,l_existing_hash\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 165,
+      "TEXT": "          FROM SDMS_SALES WHERE SHOP_ID=p_shop_id AND CLIENT_TRANSACTION_ID=p_client_transaction_id;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 166,
+      "TEXT": "        IF l_existing_hash<>l_request_hash THEN RAISE_APPLICATION_ERROR(-20303,'Sale retry key was reused for a different request.'); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 167,
+      "TEXT": "        RETURN;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 168,
+      "TEXT": "      EXCEPTION WHEN NO_DATA_FOUND THEN RAISE;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 169,
+      "TEXT": "      END;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 170,
+      "TEXT": "    WHEN OTHERS THEN ROLLBACK TO sdms_process_sale; RAISE;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 171,
+      "TEXT": "  END PROCESS_SALE;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 172,
+      "TEXT": "\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 173,
+      "TEXT": "  PROCEDURE CANCEL_SALE(p_sale_id IN NUMBER,p_actor_user_id IN NUMBER,p_reason IN VARCHAR2) IS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 174,
+      "TEXT": "    CURSOR c_lines IS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 175,
+      "TEXT": "      SELECT CATALOG_PRODUCT_ID,QUANTITY FROM SDMS_SALE_DETAILS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 176,
+      "TEXT": "       WHERE SALE_ID=p_sale_id ORDER BY CATALOG_PRODUCT_ID;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 177,
+      "TEXT": "    l_shop NUMBER;l_cashier NUMBER;l_sale_status VARCHAR2(12);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 178,
+      "TEXT": "    l_role VARCHAR2(30);l_actor_shop NUMBER;l_actor_status VARCHAR2(10);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 179,
+      "TEXT": "    l_track CHAR(1);l_old_rows NUMBER:=0;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 180,
+      "TEXT": "  BEGIN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 181,
+      "TEXT": "    SAVEPOINT sdms_cancel_sale;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 182,
+      "TEXT": "    IF p_reason IS NULL OR LENGTH(TRIM(p_reason))<3 OR LENGTH(TRIM(p_reason))>500 THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 183,
+      "TEXT": "      RAISE_APPLICATION_ERROR(-20320,'A cancellation reason from 3 to 500 characters is required.');\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 184,
+      "TEXT": "    END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 185,
+      "TEXT": "    SELECT SHOP_ID,CASHIER_USER_ID,STATUS INTO l_shop,l_cashier,l_sale_status\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 186,
+      "TEXT": "      FROM SDMS_SALES WHERE SALE_ID=p_sale_id FOR UPDATE;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 187,
+      "TEXT": "    SELECT R.ROLE_CODE,U.SHOP_ID,U.STATUS INTO l_role,l_actor_shop,l_actor_status\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 188,
+      "TEXT": "      FROM SDMS_USERS U JOIN SDMS_ROLES R ON R.ROLE_ID=U.ROLE_ID WHERE U.USER_ID=p_actor_user_id;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 189,
+      "TEXT": "    IF l_actor_status<>'ACTIVE' OR l_actor_shop<>l_shop\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 190,
+      "TEXT": "       OR (l_role='CASHIER' AND l_cashier<>p_actor_user_id)\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 191,
+      "TEXT": "       OR l_role NOT IN ('CASHIER','SHOP_MANAGER') THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 192,
+      "TEXT": "      RAISE_APPLICATION_ERROR(-20321,'Actor is not authorized to cancel this shop sale.');\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 193,
+      "TEXT": "    END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 194,
+      "TEXT": "    IF l_sale_status<>'COMPLETED' THEN RAISE_APPLICATION_ERROR(-20322,'Only a completed sale can be cancelled once.'); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 195,
+      "TEXT": "    FOR l IN c_lines LOOP\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 196,
+      "TEXT": "      SELECT TRACK_INVENTORY INTO l_track FROM SDMS_PRODUCT_CATALOG\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 197,
+      "TEXT": "       WHERE CATALOG_PRODUCT_ID=l.CATALOG_PRODUCT_ID AND SHOP_ID=l_shop FOR UPDATE;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 198,
+      "TEXT": "      IF l_track='Y' THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 199,
+      "TEXT": "        UPDATE SDMS_PRODUCT_CATALOG SET STOCK_QUANTITY=STOCK_QUANTITY+l.QUANTITY,UPDATED_AT=SYSTIMESTAMP\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 200,
+      "TEXT": "         WHERE CATALOG_PRODUCT_ID=l.CATALOG_PRODUCT_ID AND SHOP_ID=l_shop;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 201,
+      "TEXT": "      END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 202,
+      "TEXT": "      l_old_rows:=l_old_rows+1;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 203,
+      "TEXT": "    END LOOP;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 204,
+      "TEXT": "    IF l_old_rows=0 THEN RAISE_APPLICATION_ERROR(-20323,'Sale has no detail lines and cannot be cancelled.'); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 205,
+      "TEXT": "    UPDATE SDMS_SALES SET STATUS='CANCELLED' WHERE SALE_ID=p_sale_id;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 206,
+      "TEXT": "    INSERT INTO SDMS_AUDIT_LOG(ACTOR_USER_ID,ACTION_CODE,TABLE_NAME,ROW_KEY,NEW_VALUES)\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 207,
+      "TEXT": "    VALUES(p_actor_user_id,'UPDATE','SDMS_SALES',TO_CHAR(p_sale_id),\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 208,
+      "TEXT": "      JSON_OBJECT('STATUS' VALUE 'CANCELLED','REASON' VALUE TRIM(p_reason) RETURNING CLOB));\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 209,
+      "TEXT": "  EXCEPTION WHEN NO_DATA_FOUND THEN RAISE_APPLICATION_ERROR(-20324,'Sale, actor, or sale product was not found.');\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 210,
+      "TEXT": "    WHEN OTHERS THEN ROLLBACK TO sdms_cancel_sale; RAISE;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 211,
+      "TEXT": "  END CANCEL_SALE;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 212,
+      "TEXT": "END PKG_SDMS_SALES;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE",
+      "LINE": 1,
+      "TEXT": "PACKAGE PKG_SDMS_STAGING AS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE",
+      "LINE": 2,
+      "TEXT": "  PROCEDURE VALIDATE_DATA(p_report OUT CLOB);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE",
+      "LINE": 3,
+      "TEXT": "  PROCEDURE GET_INVENTORY(p_report OUT CLOB);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE",
+      "LINE": 4,
+      "TEXT": "END PKG_SDMS_STAGING;"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 1,
+      "TEXT": "PACKAGE BODY PKG_SDMS_STAGING AS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 2,
+      "TEXT": "  CURSOR c_staging IS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 3,
+      "TEXT": "    SELECT E.TABLE_NAME,U.NUM_ROWS,U.LAST_ANALYZED\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 4,
+      "TEXT": "      FROM (\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 5,
+      "TEXT": "        SELECT 'STG_CAMPAIGN_DESC' TABLE_NAME FROM DUAL UNION ALL\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 6,
+      "TEXT": "        SELECT 'STG_CAMPAIGN_TABLE' FROM DUAL UNION ALL\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 7,
+      "TEXT": "        SELECT 'STG_CAUSAL_DATA' FROM DUAL UNION ALL\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 8,
+      "TEXT": "        SELECT 'STG_COUPON' FROM DUAL UNION ALL\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 9,
+      "TEXT": "        SELECT 'STG_COUPON_REDEMPT' FROM DUAL UNION ALL\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 10,
+      "TEXT": "        SELECT 'STG_HH_DEMOGRAPHIC' FROM DUAL UNION ALL\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 11,
+      "TEXT": "        SELECT 'STG_PRODUCT' FROM DUAL UNION ALL\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 12,
+      "TEXT": "        SELECT 'STG_TRANSACTION_DATA' FROM DUAL\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 13,
+      "TEXT": "      ) E LEFT JOIN USER_TABLES U ON U.TABLE_NAME=E.TABLE_NAME\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 14,
+      "TEXT": "     ORDER BY E.TABLE_NAME;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 15,
+      "TEXT": "\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 16,
+      "TEXT": "  PROCEDURE VALIDATE_DATA(p_report OUT CLOB) IS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 17,
+      "TEXT": "  BEGIN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 18,
+      "TEXT": "    PR_VALIDATE_STAGING_DATA(p_report);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 19,
+      "TEXT": "  END VALIDATE_DATA;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 20,
+      "TEXT": "\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 21,
+      "TEXT": "  PROCEDURE GET_INVENTORY(p_report OUT CLOB) IS\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 22,
+      "TEXT": "  BEGIN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 23,
+      "TEXT": "    DBMS_LOB.CREATETEMPORARY(p_report,TRUE);\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 24,
+      "TEXT": "    DBMS_LOB.APPEND(p_report,TO_CLOB('TABLE_NAME|PUBLISHED_ROW_ESTIMATE|LAST_ANALYZED' || CHR(10)));\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 25,
+      "TEXT": "    FOR r IN c_staging LOOP\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 26,
+      "TEXT": "      DBMS_LOB.APPEND(p_report,TO_CLOB(r.TABLE_NAME || '|' || NVL(TO_CHAR(r.NUM_ROWS),'UNKNOWN') || '|'\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 27,
+      "TEXT": "        || NVL(TO_CHAR(r.LAST_ANALYZED,'YYYY-MM-DD HH24:MI:SS'),'NEVER') || CHR(10)));\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 28,
+      "TEXT": "    END LOOP;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 29,
+      "TEXT": "  EXCEPTION WHEN OTHERS THEN\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 30,
+      "TEXT": "    IF p_report IS NOT NULL AND DBMS_LOB.ISTEMPORARY(p_report)=1 THEN DBMS_LOB.FREETEMPORARY(p_report); END IF;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 31,
+      "TEXT": "    RAISE;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 32,
+      "TEXT": "  END GET_INVENTORY;\n"
+    },
+    {
+      "NAME": "PKG_SDMS_STAGING",
+      "TYPE": "PACKAGE BODY",
+      "LINE": 33,
+      "TEXT": "END PKG_SDMS_STAGING;"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 1,
+      "TEXT": "PROCEDURE PR_VALIDATE_STAGING_DATA (\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 2,
+      "TEXT": "  p_report OUT CLOB\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 3,
+      "TEXT": ")\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 4,
+      "TEXT": "IS\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 5,
+      "TEXT": "  CURSOR c_issues IS\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 6,
+      "TEXT": "    SELECT 'STG_CAMPAIGN_DESC' TABLE_NAME, 'MISSING_OR_INVALID_CAMPAIGN' ISSUE_CODE, COUNT(*) ISSUE_COUNT\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 7,
+      "TEXT": "      FROM STG_CAMPAIGN_DESC WHERE CAMPAIGN IS NULL OR VALIDATE_CONVERSION(TRIM(CAMPAIGN) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 8,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 9,
+      "TEXT": "    SELECT 'STG_CAMPAIGN_DESC','INVALID_DAY_RANGE',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 10,
+      "TEXT": "      FROM STG_CAMPAIGN_DESC\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 11,
+      "TEXT": "     WHERE (START_DAY IS NOT NULL AND VALIDATE_CONVERSION(TRIM(START_DAY) AS NUMBER)=0)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 12,
+      "TEXT": "        OR (END_DAY IS NOT NULL AND VALIDATE_CONVERSION(TRIM(END_DAY) AS NUMBER)=0)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 13,
+      "TEXT": "        OR (VALIDATE_CONVERSION(TRIM(START_DAY) AS NUMBER)=1 AND VALIDATE_CONVERSION(TRIM(END_DAY) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 14,
+      "TEXT": "            AND (CASE WHEN VALIDATE_CONVERSION(TRIM(END_DAY) AS NUMBER)=1 THEN TO_NUMBER(TRIM(END_DAY)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 15,
+      "TEXT": "              < (CASE WHEN VALIDATE_CONVERSION(TRIM(START_DAY) AS NUMBER)=1 THEN TO_NUMBER(TRIM(START_DAY)) END))\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 16,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 17,
+      "TEXT": "    SELECT 'STG_CAMPAIGN_TABLE','MISSING_OR_INVALID_KEYS',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 18,
+      "TEXT": "      FROM STG_CAMPAIGN_TABLE\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 19,
+      "TEXT": "     WHERE HOUSEHOLD_KEY IS NULL OR CAMPAIGN IS NULL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 20,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(HOUSEHOLD_KEY) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 21,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(CAMPAIGN) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 22,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 23,
+      "TEXT": "    SELECT 'STG_CAMPAIGN_TABLE','UNKNOWN_HOUSEHOLD',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 24,
+      "TEXT": "      FROM STG_CAMPAIGN_TABLE T\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 25,
+      "TEXT": "     WHERE VALIDATE_CONVERSION(TRIM(T.HOUSEHOLD_KEY) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 26,
+      "TEXT": "       AND NOT EXISTS (SELECT 1 FROM SDMS_HOUSEHOLDS H WHERE H.HOUSEHOLD_KEY=CASE WHEN VALIDATE_CONVERSION(TRIM(T.HOUSEHOLD_KEY) AS NUMBER)=1 THEN TO_NUMBER(TRIM(T.HOUSEHOLD_KEY)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 27,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 28,
+      "TEXT": "    SELECT 'STG_CAMPAIGN_TABLE','UNKNOWN_CAMPAIGN',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 29,
+      "TEXT": "      FROM STG_CAMPAIGN_TABLE T\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 30,
+      "TEXT": "     WHERE VALIDATE_CONVERSION(TRIM(T.CAMPAIGN) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 31,
+      "TEXT": "       AND NOT EXISTS (SELECT 1 FROM SDMS_CAMPAIGNS C WHERE C.CAMPAIGN=CASE WHEN VALIDATE_CONVERSION(TRIM(T.CAMPAIGN) AS NUMBER)=1 THEN TO_NUMBER(TRIM(T.CAMPAIGN)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 32,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 33,
+      "TEXT": "    SELECT 'STG_CAUSAL_DATA','MISSING_OR_INVALID_NUMERIC_KEYS',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 34,
+      "TEXT": "      FROM STG_CAUSAL_DATA\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 35,
+      "TEXT": "     WHERE PRODUCT_ID IS NULL OR STORE_ID IS NULL OR WEEK_NO IS NULL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 36,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(PRODUCT_ID) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 37,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(STORE_ID) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 38,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(WEEK_NO) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 39,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 40,
+      "TEXT": "    SELECT 'STG_CAUSAL_DATA','UNKNOWN_PRODUCT',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 41,
+      "TEXT": "      FROM STG_CAUSAL_DATA T\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 42,
+      "TEXT": "     WHERE VALIDATE_CONVERSION(TRIM(T.PRODUCT_ID) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 43,
+      "TEXT": "       AND NOT EXISTS (SELECT 1 FROM SDMS_PRODUCTS P WHERE P.PRODUCT_ID=CASE WHEN VALIDATE_CONVERSION(TRIM(T.PRODUCT_ID) AS NUMBER)=1 THEN TO_NUMBER(TRIM(T.PRODUCT_ID)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 44,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 45,
+      "TEXT": "    SELECT 'STG_CAUSAL_DATA','UNKNOWN_STORE',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 46,
+      "TEXT": "      FROM STG_CAUSAL_DATA T\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 47,
+      "TEXT": "     WHERE VALIDATE_CONVERSION(TRIM(T.STORE_ID) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 48,
+      "TEXT": "       AND NOT EXISTS (SELECT 1 FROM SDMS_STORES S WHERE S.STORE_ID=CASE WHEN VALIDATE_CONVERSION(TRIM(T.STORE_ID) AS NUMBER)=1 THEN TO_NUMBER(TRIM(T.STORE_ID)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 49,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 50,
+      "TEXT": "    SELECT 'STG_COUPON','MISSING_OR_INVALID_KEYS',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 51,
+      "TEXT": "      FROM STG_COUPON\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 52,
+      "TEXT": "     WHERE COUPON_UPC IS NULL OR PRODUCT_ID IS NULL OR CAMPAIGN IS NULL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 53,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(COUPON_UPC) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 54,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(PRODUCT_ID) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 55,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(CAMPAIGN) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 56,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 57,
+      "TEXT": "    SELECT 'STG_COUPON','UNKNOWN_PRODUCT',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 58,
+      "TEXT": "      FROM STG_COUPON T\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 59,
+      "TEXT": "     WHERE VALIDATE_CONVERSION(TRIM(T.PRODUCT_ID) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 60,
+      "TEXT": "       AND NOT EXISTS (SELECT 1 FROM SDMS_PRODUCTS P WHERE P.PRODUCT_ID=CASE WHEN VALIDATE_CONVERSION(TRIM(T.PRODUCT_ID) AS NUMBER)=1 THEN TO_NUMBER(TRIM(T.PRODUCT_ID)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 61,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 62,
+      "TEXT": "    SELECT 'STG_COUPON','UNKNOWN_CAMPAIGN',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 63,
+      "TEXT": "      FROM STG_COUPON T\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 64,
+      "TEXT": "     WHERE VALIDATE_CONVERSION(TRIM(T.CAMPAIGN) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 65,
+      "TEXT": "       AND NOT EXISTS (SELECT 1 FROM SDMS_CAMPAIGNS C WHERE C.CAMPAIGN=CASE WHEN VALIDATE_CONVERSION(TRIM(T.CAMPAIGN) AS NUMBER)=1 THEN TO_NUMBER(TRIM(T.CAMPAIGN)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 66,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 67,
+      "TEXT": "    SELECT 'STG_COUPON_REDEMPT','MISSING_OR_INVALID_KEYS',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 68,
+      "TEXT": "      FROM STG_COUPON_REDEMPT\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 69,
+      "TEXT": "     WHERE HOUSEHOLD_KEY IS NULL OR DAY IS NULL OR COUPON_UPC IS NULL OR CAMPAIGN IS NULL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 70,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(HOUSEHOLD_KEY) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 71,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(DAY) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 72,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(COUPON_UPC) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 73,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(CAMPAIGN) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 74,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 75,
+      "TEXT": "    SELECT 'STG_COUPON_REDEMPT','UNKNOWN_HOUSEHOLD',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 76,
+      "TEXT": "      FROM STG_COUPON_REDEMPT T\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 77,
+      "TEXT": "     WHERE VALIDATE_CONVERSION(TRIM(T.HOUSEHOLD_KEY) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 78,
+      "TEXT": "       AND NOT EXISTS (SELECT 1 FROM SDMS_HOUSEHOLDS H WHERE H.HOUSEHOLD_KEY=CASE WHEN VALIDATE_CONVERSION(TRIM(T.HOUSEHOLD_KEY) AS NUMBER)=1 THEN TO_NUMBER(TRIM(T.HOUSEHOLD_KEY)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 79,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 80,
+      "TEXT": "    SELECT 'STG_HH_DEMOGRAPHIC','MISSING_OR_INVALID_HOUSEHOLD',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 81,
+      "TEXT": "      FROM STG_HH_DEMOGRAPHIC WHERE HOUSEHOLD_KEY IS NULL OR VALIDATE_CONVERSION(TRIM(HOUSEHOLD_KEY) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 82,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 83,
+      "TEXT": "    SELECT 'STG_HH_DEMOGRAPHIC','UNKNOWN_HOUSEHOLD',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 84,
+      "TEXT": "      FROM STG_HH_DEMOGRAPHIC T\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 85,
+      "TEXT": "     WHERE VALIDATE_CONVERSION(TRIM(T.HOUSEHOLD_KEY) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 86,
+      "TEXT": "       AND NOT EXISTS (SELECT 1 FROM SDMS_HOUSEHOLDS H WHERE H.HOUSEHOLD_KEY=CASE WHEN VALIDATE_CONVERSION(TRIM(T.HOUSEHOLD_KEY) AS NUMBER)=1 THEN TO_NUMBER(TRIM(T.HOUSEHOLD_KEY)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 87,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 88,
+      "TEXT": "    SELECT 'STG_PRODUCT','MISSING_OR_INVALID_PRODUCT_ID',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 89,
+      "TEXT": "      FROM STG_PRODUCT WHERE PRODUCT_ID IS NULL OR VALIDATE_CONVERSION(TRIM(PRODUCT_ID) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 90,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 91,
+      "TEXT": "    SELECT 'STG_PRODUCT','UNKNOWN_PRODUCT_ID',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 92,
+      "TEXT": "      FROM STG_PRODUCT T\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 93,
+      "TEXT": "     WHERE VALIDATE_CONVERSION(TRIM(T.PRODUCT_ID) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 94,
+      "TEXT": "       AND NOT EXISTS (SELECT 1 FROM SDMS_PRODUCTS P WHERE P.PRODUCT_ID=CASE WHEN VALIDATE_CONVERSION(TRIM(T.PRODUCT_ID) AS NUMBER)=1 THEN TO_NUMBER(TRIM(T.PRODUCT_ID)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 95,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 96,
+      "TEXT": "    SELECT 'STG_TRANSACTION_DATA','MISSING_OR_INVALID_REQUIRED_VALUES',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 97,
+      "TEXT": "      FROM STG_TRANSACTION_DATA\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 98,
+      "TEXT": "     WHERE HOUSEHOLD_KEY IS NULL OR BASKET_ID IS NULL OR DAY IS NULL OR PRODUCT_ID IS NULL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 99,
+      "TEXT": "        OR QUANTITY IS NULL OR SALES_VALUE IS NULL OR STORE_ID IS NULL OR WEEK_NO IS NULL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 100,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(HOUSEHOLD_KEY) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 101,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(BASKET_ID) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 102,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(DAY) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 103,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(PRODUCT_ID) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 104,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(QUANTITY) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 105,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(SALES_VALUE) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 106,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(STORE_ID) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 107,
+      "TEXT": "        OR VALIDATE_CONVERSION(TRIM(WEEK_NO) AS NUMBER)=0\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 108,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 109,
+      "TEXT": "    SELECT 'STG_TRANSACTION_DATA','UNKNOWN_PRODUCT',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 110,
+      "TEXT": "      FROM STG_TRANSACTION_DATA T\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 111,
+      "TEXT": "     WHERE VALIDATE_CONVERSION(TRIM(T.PRODUCT_ID) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 112,
+      "TEXT": "       AND NOT EXISTS (SELECT 1 FROM SDMS_PRODUCTS P WHERE P.PRODUCT_ID=CASE WHEN VALIDATE_CONVERSION(TRIM(T.PRODUCT_ID) AS NUMBER)=1 THEN TO_NUMBER(TRIM(T.PRODUCT_ID)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 113,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 114,
+      "TEXT": "    SELECT 'STG_TRANSACTION_DATA','UNKNOWN_HOUSEHOLD',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 115,
+      "TEXT": "      FROM STG_TRANSACTION_DATA T\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 116,
+      "TEXT": "     WHERE VALIDATE_CONVERSION(TRIM(T.HOUSEHOLD_KEY) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 117,
+      "TEXT": "       AND NOT EXISTS (SELECT 1 FROM SDMS_HOUSEHOLDS H WHERE H.HOUSEHOLD_KEY=CASE WHEN VALIDATE_CONVERSION(TRIM(T.HOUSEHOLD_KEY) AS NUMBER)=1 THEN TO_NUMBER(TRIM(T.HOUSEHOLD_KEY)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 118,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 119,
+      "TEXT": "    SELECT 'STG_TRANSACTION_DATA','UNKNOWN_STORE',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 120,
+      "TEXT": "      FROM STG_TRANSACTION_DATA T\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 121,
+      "TEXT": "     WHERE VALIDATE_CONVERSION(TRIM(T.STORE_ID) AS NUMBER)=1\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 122,
+      "TEXT": "       AND NOT EXISTS (SELECT 1 FROM SDMS_STORES S WHERE S.STORE_ID=CASE WHEN VALIDATE_CONVERSION(TRIM(T.STORE_ID) AS NUMBER)=1 THEN TO_NUMBER(TRIM(T.STORE_ID)) END)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 123,
+      "TEXT": "    UNION ALL\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 124,
+      "TEXT": "    SELECT 'STG_TRANSACTION_DATA','NEGATIVE_QUANTITY_OR_SALES_VALUE',COUNT(*)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 125,
+      "TEXT": "      FROM STG_TRANSACTION_DATA\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 126,
+      "TEXT": "     WHERE (VALIDATE_CONVERSION(TRIM(QUANTITY) AS NUMBER)=1 AND (CASE WHEN VALIDATE_CONVERSION(TRIM(QUANTITY) AS NUMBER)=1 THEN TO_NUMBER(TRIM(QUANTITY)) END) < 0)\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 127,
+      "TEXT": "        OR (VALIDATE_CONVERSION(TRIM(SALES_VALUE) AS NUMBER)=1 AND (CASE WHEN VALIDATE_CONVERSION(TRIM(SALES_VALUE) AS NUMBER)=1 THEN TO_NUMBER(TRIM(SALES_VALUE)) END) < 0);\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 128,
+      "TEXT": "BEGIN\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 129,
+      "TEXT": "  DBMS_LOB.CREATETEMPORARY(p_report, TRUE);\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 130,
+      "TEXT": "  DBMS_LOB.APPEND(p_report, TO_CLOB('TABLE_NAME|ISSUE_CODE|ISSUE_COUNT' || CHR(10)));\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 131,
+      "TEXT": "  FOR r IN c_issues LOOP\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 132,
+      "TEXT": "    DBMS_LOB.APPEND(p_report, TO_CLOB(r.TABLE_NAME || '|' || r.ISSUE_CODE || '|' || TO_CHAR(r.ISSUE_COUNT) || CHR(10)));\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 133,
+      "TEXT": "  END LOOP;\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 134,
+      "TEXT": "EXCEPTION\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 135,
+      "TEXT": "  WHEN OTHERS THEN\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 136,
+      "TEXT": "    IF p_report IS NOT NULL AND DBMS_LOB.ISTEMPORARY(p_report)=1 THEN DBMS_LOB.FREETEMPORARY(p_report); END IF;\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 137,
+      "TEXT": "    RAISE;\n"
+    },
+    {
+      "NAME": "PR_VALIDATE_STAGING_DATA",
+      "TYPE": "PROCEDURE",
+      "LINE": 138,
+      "TEXT": "END PR_VALIDATE_STAGING_DATA;"
+    }
+  ]
+}

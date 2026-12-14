@@ -1,0 +1,61 @@
+const KNOWLEDGE = Object.freeze([
+  ['Retail sales','A completed checkout recorded in SDMS.','Shows what customers bought and what the shop collected.','APP_SALES, APP_SALE_DETAILS, APP_PAYMENTS','Explain transaction count, recorded amount and selected date range; a saved sale is not the same as an attempted checkout.','sale sales checkout transaction receipt'],
+  ['Revenue','The recorded value of completed sales after discounts, using the configured currency.','Tracks recorded trading activity.','APP_SALES.TOTAL_AMOUNT, APP_SYSTEM_SETTINGS','Name the currency and period returned by Oracle. Do not infer profit from revenue.','revenue turnover takings income sales'],
+  ['Sales quantity','The number of units sold in completed transactions.','Shows unit demand independently from money values.','APP_SALE_DETAILS.QUANTITY','Aggregate units over the requested period and authorized shop scope.','quantity units items sold volume'],
+  ['Average transaction value','Completed sales revenue divided by completed transaction count.','Summarizes typical sale size, but can be affected by a few large baskets.','APP_SALES.TOTAL_AMOUNT and SALE_ID','Only report when the count is nonzero and explain the period.','average transaction value average basket ticket size'],
+  ['Product performance','Recorded units and revenue associated with a product in completed sales.','Helps compare demand and sales contribution.','APP_SALE_DETAILS joined to APP_SALES and APP_PRODUCTS','State the measure used; revenue ranking and unit ranking can differ.','product performance best seller popular product'],
+  ['Product profitability','Revenue less attributable product cost over a defined period.','Can inform margin decisions when cost data is complete and current.','APP_PRODUCTS.COST_PRICE and APP_SALE_DETAILS; data quality must be checked','Do not claim profit or margin unless costs are present, current and comparable.','profit profitability margin cost'],
+  ['Customer registration','An operational customer record created for SDMS use.','Supports customer lookup and eligible membership association.','APP_CUSTOMERS','APP_CUSTOMERS is the operational source; do not use legacy SDMS_CUSTOMERS.','customer registration buyer client register'],
+  ['Membership','A dated relationship between an APP_CUSTOMERS record and a shop.','Supports eligibility checks and membership reporting.','APP_MEMBERSHIPS','Status and date validity both matter; a row labelled ACTIVE can still be outside its dates.','membership member loyalty'],
+  ['Membership duration','Completed calendar months between the membership start and the evaluation date.','Determines which configured tier applies.','APP_FN_COMPLETED_MONTHS and APP_PKG_RULES','The Oracle policy resolver is authoritative; do not estimate a tier from elapsed days.','duration tenure months member'],
+  ['Membership benefits','Benefits configured for a valid membership, including eligible discount rules.','Makes eligibility and promotional terms consistent.','APP_DISCOUNT_RULE_SETS, APP_DISCOUNT_RULES, APP_DISCOUNT_RULE_EXCLUSIONS','Describe only the active effective rules returned for the selected shop.','benefits loyalty reward'],
+  ['Discount eligibility','Whether a sale, customer, membership, product and active rule qualify under current policy.','Prevents discounts being granted outside approved terms.','APP_PKG_RULES, APP_MEMBERSHIPS, APP_DISCOUNT_RULE_EXCLUSIONS','Oracle decides eligibility at checkout; do not infer it from customer status alone.','eligible eligibility qualifies'],
+  ['Discount percentage','The configured rate applied to eligible value.','Expresses the proportional reduction before rounding.','APP_DISCOUNT_RULES.DISCOUNT_PERCENT and APP_SALES.DISCOUNT_PERCENT','Report the stored/applied rate and identify the rule scope when available.','discount percentage rate percent'],
+  ['Discount amount','The monetary reduction recorded for a sale.','Shows savings and reconciles subtotal to total.','APP_SALES.DISCOUNT_AMOUNT and APP_DISCOUNT_APPLICATIONS','Use the recorded amount; do not derive a different amount from a rounded percentage.','discount amount savings reduction'],
+  ['Subtotal','The sum of sale line values before discounts.','Provides the base for discount and payment reconciliation.','APP_SALES.SUBTOTAL and APP_SALE_DETAILS.LINE_SUBTOTAL','Describe the exact subtotal basis and currency.','subtotal gross before discount'],
+  ['Final sale total','The amount payable after the recorded discount.','Reconciles checkout and payment.','APP_SALES.TOTAL_AMOUNT and APP_PAYMENTS','The completed Oracle transaction is authoritative.','final total payable net total'],
+  ['Stock availability','The recorded quantity available for an inventory-tracked product.','Helps prevent checkout of unavailable goods.','APP_PRODUCTS.STOCK_QUANTITY and APP_PRODUCTS.TRACK_INVENTORY','Stock can change; checkout revalidates it in Oracle.','stock availability inventory available quantity'],
+  ['Low stock','Tracked stock at or below the configured reorder level.','Signals an item for review and possible replenishment.','APP_PRODUCTS.STOCK_QUANTITY and REORDER_LEVEL; APP_V_LOW_STOCK','This is a threshold warning, not a purchase recommendation or proof of supplier order.','low stock running low reorder'],
+  ['Inventory movement','A recorded change in stock quantity with a type and before/after balance.','Provides an operational stock trail.','APP_STOCK_MOVEMENTS','Only recorded movements are evidence; never invent historical movement rows.','inventory movement stock history adjustment received'],
+  ['Sales trends','Sales measures grouped by calendar periods for comparison.','Shows direction across observed intervals.','APP_V_MONTHLY_SALES or date-filtered APP_SALES','Describe observed data only; comparisons need equal periods and scope.','trend growth comparison daily monthly weekly'],
+  ['Best-selling products','Products ranked by recorded units or revenue.','Helps identify products with observed demand.','APP_SALE_DETAILS joined to completed APP_SALES','State whether ranking uses units or revenue, plus period and scope.','best selling top product popular'],
+  ['Slow-moving products','Products with relatively low recorded sales in a chosen period.','Can help prioritize review of assortment and stock.','APP_PRODUCTS compared with APP_SALE_DETAILS and completed APP_SALES','Low or zero sales in one period does not prove a product will not sell.','slow moving low demand no sales'],
+  ['Shop performance','Recorded operational measures for one shop or an authorized system-wide comparison.','Supports management review.','APP_SALES and SDMS_SHOPS','Managers see their assigned shop; only Central Admin can compare system-wide shops.','shop performance branch store'],
+  ['Cashier operations','Authorized point-of-sale tasks performed by the signed-in cashier.','Supports accurate checkout and accountable transactions.','APP_SALES.CASHIER_USER_ID, APP_PAYMENTS, SDMS_USERS','Cashier access is scoped to assigned shop and own sales where required.','cashier checkout register receipt'],
+  ['Manager responsibilities','Managing permitted operations for the authenticated assigned shop.','Keeps shop work within delegated authority.','Authenticated SDMS_USERS role/shop and APP operational tables','A Shop Manager cannot use a caller-supplied shop ID to widen access.','manager responsibilities shop manager'],
+  ['Central Admin responsibilities','System-wide administration allowed by the assigned role.','Supports shared configuration and oversight.','SDMS_USERS, SDMS_ROLES, SDMS_SHOPS and authorized APP tables','Central Admin authority does not make protected credentials suitable for chatbot output.','central admin administrator'],
+  ['Sales reports','Date-filtered summaries of completed transactions and related amounts.','Makes transaction activity easier to review.','APP_SALES, APP_SALE_DETAILS, APP_PAYMENTS','Check report period, currency, shop, cashier scope and completion status.','sales report report history'],
+  ['Discount reports','Summaries of recorded discount applications and values.','Shows how configured benefits were used.','APP_DISCOUNT_APPLICATIONS joined to APP_SALES','Applications are recorded evidence; do not infer promotion causality.','discount report utilization'],
+  ['Customer activity','Recorded registrations, memberships and customer-linked sales.','Provides an operational view of customer engagement.','APP_CUSTOMERS, APP_MEMBERSHIPS, APP_SALES','Use only authorized fields and scope; do not expose personal details unnecessarily.','customer activity customer behavior'],
+  ['Promotional discounts','Discounts configured in an approved rule set for an effective period/scope.','Allows controlled campaigns without arbitrary cashier pricing.','APP_DISCOUNT_RULE_SETS, APP_DISCOUNT_RULES, APP_DISCOUNT_RULE_EXCLUSIONS','Do not combine rules unless the authoritative policy explicitly allows it.','promotion promotional discount campaign'],
+  ['Audit and transaction history','Recorded events associated with changes and operational transactions.','Supports traceability and review.','APP_AUDIT_LOG and related APP tables','Audit content can be summarized, but credentials and private fields must never be disclosed.','audit transaction history event trace'],
+  ['Oracle connection status','Whether the backend can currently reach its configured Oracle service.','Separates service availability from business data.','Authenticated API health check','A successful health check is a point-in-time result, not a guarantee that later writes succeed.','oracle connected database status connection'],
+  ['Discount rule scope','A complete active shop rule set takes precedence; otherwise the complete active global set applies.','Avoids silently mixing policy rows from different scopes.','APP_PKG_RULES and APP_DISCOUNT_RULE_SETS','If Oracle cannot resolve a valid set, checkout should report the policy error.','global shop override rule set policy'],
+  ['Payment and change','Payment details recorded for a completed sale, including amount received and change.','Reconciles cash handling with the final sale total.','APP_PAYMENTS joined to APP_SALES','SDMS records payment method/details; it does not process a payment provider transaction.','payment change card cash mobile money']
+]);
+
+const SYNONYMS = Object.freeze([
+  [/\b(turn[- ]?over|takings|sales volume)\b/g,'revenue'],[/\b(buyer|client|shopper)\b/g,'customer'],[/\b(loyalty|loyalty card)\b/g,'membership'],
+  [/\b(item|stock item|sku)\b/g,'product'],[/\b(branch|store)\b/g,'shop'],[/\b(saving|savings|reduction|markdown)\b/g,'discount'],
+  [/\b(receipt|checkout|purchase)\b/g,'sale'],[/\b(available quantity|on hand|on-hand)\b/g,'stock'],[/\b(top seller|popular item)\b/g,'best selling product'],
+  [/\b(monthly|month to date)\b/g,'this month'],[/\b(yesterday's|yesterdays)\b/g,'yesterday'],[/\b(today's|todays)\b/g,'today']
+]);
+function normalizeCommercialQuestion(value) {
+  let text=String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,' ').replace(/[^a-z0-9_\s-]/g,' ').replace(/\s+/g,' ').trim();
+  for(const [pattern,replacement] of SYNONYMS) text=text.replace(pattern,replacement);
+  return text.replace(/\s+/g,' ').trim();
+}
+function retrieveCommercialKnowledge(question, limit=8) {
+  const normalized=normalizeCommercialQuestion(question), tokens=new Set(normalized.split(/\s+/).filter(word=>word.length>2));
+  if(!tokens.size)return [];
+  return KNOWLEDGE.map(entry=>{
+    const searchable=normalizeCommercialQuestion(`${entry[0]} ${entry[1]} ${entry[5]}`);
+    let score=0;for(const token of tokens)if(searchable.includes(token))score+=token.length>5?2:1;
+    return {score,concept:entry[0],meaning:entry[1],why:entry[2],source:entry[3],explanation:entry[4]};
+  }).filter(item=>item.score>0).sort((a,b)=>b.score-a.score||a.concept.localeCompare(b.concept)).slice(0,limit);
+}
+function commercialKnowledgePrompt(question) {
+  return retrieveCommercialKnowledge(question,6).map(item=>`${item.concept}: ${item.meaning} Why it matters: ${item.why} Oracle source: ${item.source}. Explain simply: ${item.explanation}`).join('\n');
+}
+
+module.exports={KNOWLEDGE,normalizeCommercialQuestion,retrieveCommercialKnowledge,commercialKnowledgePrompt};

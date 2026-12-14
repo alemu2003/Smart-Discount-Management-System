@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Connect SDMS</title>
+  <link rel="stylesheet" href="endpoint-setup.css">
+</head>
+<body>
+  <main class="card">
+    <div class="brand"><img src="assets/sdms-official-logo.png" alt="SDMS"><span>SDMS</span></div>
+    <p class="eyebrow">SECURE SERVER CONNECTION</p>
+    <h1>Connect to SDMS</h1>
+    <p class="intro">Enter the HTTPS API address supplied by your SDMS administrator. Oracle credentials are not entered or stored on this computer.</p>
+    <form id="endpoint-form">
+      <label for="apiBase">SDMS API address</label>
+      <input id="apiBase" name="apiBase" type="url" required maxlength="300" placeholder="https://sdms.example.org/api" autocomplete="url" spellcheck="false">
+      <p class="hint">Use only the exact address provided by your organization. The connection is verified using HTTPS.</p>
+      <div id="status" class="status" role="status" aria-live="polite">Not connected</div>
+      <div class="actions">
+        <button type="button" id="test" class="secondary">Test connection</button>
+        <button type="submit" id="save" class="primary">Save and continue</button>
+      </div>
+    </form>
+    <p class="footnote">If you do not have an approved API address, contact your SDMS administrator.</p>
+  </main>
+  <script src="endpoint-setup.js"></script>
+</body>
+</html>

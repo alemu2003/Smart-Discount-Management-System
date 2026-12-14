@@ -1,0 +1,198 @@
+{
+  "sourceFile": "data\\sdms-demo-data.json",
+  "sha256": "631dc95e93cec98241f0be10b7eee1f61e12bd2e3be1c387b4b6ed6a578bf4e5",
+  "metadata": {
+    "mode": "MOCK",
+    "seed": "0x5D15C0DE",
+    "generatedAt": "2026-12-11T12:00:00.000Z",
+    "seedVersion": 2,
+    "datasetLabel": "Fictional operational records"
+  },
+  "counts": {
+    "shops": 4,
+    "users": 3,
+    "categories": 20,
+    "products": 240,
+    "customers": 240,
+    "memberships": 240,
+    "rulesets": 1,
+    "rules": 5,
+    "exclusions": 0,
+    "sales": 323,
+    "saleDetails": 788,
+    "discountApplications": 253,
+    "auditLog": 324,
+    "settings": 1
+  },
+  "idStats": {
+    "shops": {
+      "count": 4,
+      "min": 6,
+      "max": 23,
+      "duplicateIds": []
+    },
+    "categories": {
+      "count": 20,
+      "min": 1,
+      "max": 20,
+      "duplicateIds": []
+    },
+    "products": {
+      "count": 240,
+      "min": 1001,
+      "max": 1240,
+      "duplicateIds": []
+    },
+    "customers": {
+      "count": 240,
+      "min": 1,
+      "max": 240,
+      "duplicateIds": []
+    },
+    "memberships": {
+      "count": 240,
+      "min": 1,
+      "max": 240,
+      "duplicateIds": []
+    },
+    "rulesets": {
+      "count": 1,
+      "min": 1,
+      "max": 1,
+      "duplicateIds": []
+    },
+    "rules": {
+      "count": 5,
+      "min": 1,
+      "max": 5,
+      "duplicateIds": []
+    },
+    "sales": {
+      "count": 323,
+      "min": 1,
+      "max": 320,
+      "duplicateIds": [
+        {
+          "value": 203,
+          "count": 2
+        },
+        {
+          "value": 202,
+          "count": 2
+        },
+        {
+          "value": 201,
+          "count": 2
+        }
+      ]
+    },
+    "saleDetails": {
+      "count": 788,
+      "min": 1,
+      "max": 788,
+      "duplicateIds": []
+    },
+    "discountApplications": {
+      "count": 253,
+      "min": 1,
+      "max": 253,
+      "duplicateIds": []
+    },
+    "auditLog": {
+      "count": 324,
+      "min": 1,
+      "max": 324,
+      "duplicateIds": []
+    }
+  },
+  "uniqueness": {
+    "categoryNames": [],
+    "customerCodes": [],
+    "customerEmails": [],
+    "customerPhones": [],
+    "membershipNumbers": [],
+    "ruleSetSequence": [],
+    "productSkus": [],
+    "productBarcodes": [],
+    "saleClientTransactionIds": [],
+    "saleReceipts": [
+      {
+        "value": "DEMO-001-000203",
+        "count": 2
+      },
+      {
+        "value": "DEMO-001-000202",
+        "count": 2
+      },
+      {
+        "value": "DEMO-001-000201",
+        "count": 2
+      }
+    ]
+  },
+  "maxFieldLengths": {
+    "customerCode": 11,
+    "customerFirstName": 8,
+    "customerLastName": 10,
+    "customerFullName": 19,
+    "phone": 13,
+    "email": 36,
+    "country": 32,
+    "city": 13,
+    "address": 17,
+    "sku": 11,
+    "barcode": 12,
+    "productName": 35,
+    "description": 52,
+    "membershipNumber": 12,
+    "receiptNumber": 15,
+    "clientTransactionId": 36,
+    "cashierName": 26,
+    "auditRowKey": 3,
+    "settingKey": 25
+  },
+  "salesByStatus": {
+    "COMPLETED": 311,
+    "CANCELLED": 12
+  },
+  "references": {
+    "brokenCount": 0,
+    "broken": [],
+    "detailOwnerIssues": {
+      "missing": 0,
+      "unclaimed": 0,
+      "multiplyClaimed": 0
+    }
+  },
+  "totalsMismatches": [],
+  "externalReferences": {
+    "shopIds": [
+      6,
+      21,
+      22,
+      23
+    ],
+    "cashierAndAuditUserIds": [
+      42,
+      41
+    ]
+  },
+  "staleNextIds": {
+    "products": {
+      "next": 1121,
+      "max": 1240
+    },
+    "customers": {
+      "next": 151,
+      "max": 240
+    },
+    "memberships": {
+      "next": 151,
+      "max": 240
+    },
+    "sales": {
+      "next": 204,
+      "max": 320
+    }
+  }
+}

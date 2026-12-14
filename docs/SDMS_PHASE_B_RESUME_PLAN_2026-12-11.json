@@ -1,0 +1,71 @@
+﻿{
+  "mode": "PLAN_ONLY_READ_ONLY",
+  "source": "D:\\COURSES\\SQL_PL\\FINAL PROJECT\\SDMS_Desktop_App\\data\\sdms-demo-data.json",
+  "sha256": "631dc95e93cec98241f0be10b7eee1f61e12bd2e3be1c387b4b6ed6a578bf4e5",
+  "counts": {
+    "categories": 20,
+    "customers": 240,
+    "products": 240,
+    "suppliers": 0,
+    "memberships": 240,
+    "rulesets": 1,
+    "rules": 5,
+    "exclusions": 0,
+    "sales": 323,
+    "saleDetails": 788,
+    "discountApplications": 253,
+    "payments": 323,
+    "stockMovements": 0,
+    "auditLog": 324,
+    "notifications": 0,
+    "settings": 1
+  },
+  "emptyByDesign": [
+    "APP_SUPPLIERS",
+    "APP_STOCK_MOVEMENTS",
+    "APP_NOTIFICATIONS"
+  ],
+  "duplicateSaleReview": {
+    "targetIds": 323,
+    "sourceIdGroups": [
+      {
+        "sourceSaleId": "201",
+        "count": 2,
+        "transactions": [
+          "16952b5c-e1e2-486a-b878-749eb17a4c19",
+          "demo-tx-000201"
+        ]
+      },
+      {
+        "sourceSaleId": "202",
+        "count": 2,
+        "transactions": [
+          "63b3b001-18ae-4b07-9cd7-c8b34c911995",
+          "demo-tx-000202"
+        ]
+      },
+      {
+        "sourceSaleId": "203",
+        "count": 2,
+        "transactions": [
+          "5e6a2d86-742c-4b0e-9028-ce1357bf7f78",
+          "demo-tx-000203"
+        ]
+      }
+    ],
+    "receiptPairs": [
+      {
+        "receiptNumber": "DEMO-001-000201",
+        "count": 2
+      },
+      {
+        "receiptNumber": "DEMO-001-000202",
+        "count": 2
+      },
+      {
+        "receiptNumber": "DEMO-001-000203",
+        "count": 2
+      }
+    ]
+  }
+}

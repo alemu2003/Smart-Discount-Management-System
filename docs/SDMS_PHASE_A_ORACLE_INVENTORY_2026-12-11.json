@@ -1,0 +1,3113 @@
+{
+  "context": {
+    "CURRENT_SCHEMA": "SMARTDISCOUNT",
+    "SERVICE_NAME": "xepdb1"
+  },
+  "objects": [
+    {
+      "OBJECT_NAME": "FN_APPROVED_MEMBERSHIP_RATE",
+      "OBJECT_TYPE": "FUNCTION",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "FN_CALCULATE_DISCOUNT_AMOUNT",
+      "OBJECT_TYPE": "FUNCTION",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "FN_CALCULATE_FINAL_TOTAL",
+      "OBJECT_TYPE": "FUNCTION",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "FN_COMPLETED_MEMBERSHIP_MONTHS",
+      "OBJECT_TYPE": "FUNCTION",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PKG_SDMS_STAGING",
+      "OBJECT_TYPE": "PACKAGE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PKG_SDMS_SALES",
+      "OBJECT_TYPE": "PACKAGE BODY",
+      "STATUS": "INVALID"
+    },
+    {
+      "OBJECT_NAME": "PKG_SDMS_STAGING",
+      "OBJECT_TYPE": "PACKAGE BODY",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "PR_VALIDATE_STAGING_DATA",
+      "OBJECT_TYPE": "PROCEDURE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "ISEQ$$_76504",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "ISEQ$$_76508",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "ISEQ$$_76512",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SEQ_CAUSAL_PROMOTION_ID",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SEQ_SDMS_CUSTOMERS",
+      "OBJECT_TYPE": "SEQUENCE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_BASKETS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_BASKET_LINES",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_CAMPAIGNS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_CAUSAL_PROMOTIONS_BKP",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_COUPONS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_COUPON_PRODUCTS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_CUSTOMERS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_HOUSEHOLDS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_PRODUCTS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_ROLES",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_SHOPS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_STORES",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_USERS",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "SDMS_ZERO_LINES_BACKUP",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_CAMPAIGN_DESC",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_CAMPAIGN_TABLE",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_CAUSAL_DATA",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_COUPON",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_COUPON_REDEMPT",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_HH_DEMOGRAPHIC",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_PRODUCT",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    },
+    {
+      "OBJECT_NAME": "STG_TRANSACTION_DATA",
+      "OBJECT_TYPE": "TABLE",
+      "STATUS": "VALID"
+    }
+  ],
+  "columns": [
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "BASKET_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 15,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "DAY",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 5,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "STORE_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "TRANS_TIME",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 5,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "COLUMN_ID": 6,
+      "COLUMN_NAME": "WEEK_NO",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 5,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "BASKET_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 15,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "PRODUCT_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "QUANTITY",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "SALES_VALUE",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 12,
+      "DATA_SCALE": 2,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "RETAIL_DISC",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 12,
+      "DATA_SCALE": 2,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "COLUMN_ID": 6,
+      "COLUMN_NAME": "COUPON_DISC",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 12,
+      "DATA_SCALE": 2,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "COLUMN_ID": 7,
+      "COLUMN_NAME": "COUPON_MATCH_DISC",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 12,
+      "DATA_SCALE": 2,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGNS",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "CAMPAIGN",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGNS",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "DESCRIPTION",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 20,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGNS",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "START_DAY",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 5,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGNS",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "END_DAY",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 5,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "CAMPAIGN",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "DESCRIPTION",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 20,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "PRODUCT_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "STORE_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "WEEK_NO",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 5,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "DISPLAY",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 20,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "MAILER",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 20,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "COLUMN_ID": 6,
+      "COLUMN_NAME": "CAUSAL_PROMOTION_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS_BKP",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "PRODUCT_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS_BKP",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "STORE_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS_BKP",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "WEEK_NO",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 5,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS_BKP",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "DISPLAY",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 20,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS_BKP",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "MAILER",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 20,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPONS",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "COUPON_UPC",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 15,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPONS",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "CAMPAIGN",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "COUPON_UPC",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 15,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "CAMPAIGN",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "PRODUCT_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "DAY",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 5,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "COUPON_UPC",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 15,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "CAMPAIGN",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "CUSTOMER_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": "\"SMARTDISCOUNT\".\"SEQ_SDMS_CUSTOMERS\".\"NEXTVAL\""
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "FULL_NAME",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 150,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "PHONE",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "EMAIL",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 150,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "DATE_OF_BIRTH",
+      "DATA_TYPE": "DATE",
+      "DATA_LENGTH": 7,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "COLUMN_ID": 6,
+      "COLUMN_NAME": "STATUS",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 10,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": "'ACTIVE' "
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "COLUMN_ID": 7,
+      "COLUMN_NAME": "CREATED_AT",
+      "DATA_TYPE": "TIMESTAMP(6)",
+      "DATA_LENGTH": 11,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": 6,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": "SYSTIMESTAMP "
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "COLUMN_ID": 8,
+      "COLUMN_NAME": "UPDATED_AT",
+      "DATA_TYPE": "TIMESTAMP(6)",
+      "DATA_LENGTH": 11,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": 6,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_HOUSEHOLDS",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_HOUSEHOLDS",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "AGE_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 10,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_HOUSEHOLDS",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "MARITAL_STATUS_CODE",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 5,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_HOUSEHOLDS",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "INCOME_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 20,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_HOUSEHOLDS",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "HOMEOWNER_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_HOUSEHOLDS",
+      "COLUMN_ID": 6,
+      "COLUMN_NAME": "HH_COMP_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_HOUSEHOLDS",
+      "COLUMN_ID": 7,
+      "COLUMN_NAME": "HOUSEHOLD_SIZE_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 10,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_HOUSEHOLDS",
+      "COLUMN_ID": 8,
+      "COLUMN_NAME": "KID_CATEGORY_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 20,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_PRODUCTS",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "PRODUCT_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_PRODUCTS",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "MANUFACTURER",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_PRODUCTS",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "DEPARTMENT",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_PRODUCTS",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "BRAND",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 20,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_PRODUCTS",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "COMMODITY_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 50,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_PRODUCTS",
+      "COLUMN_ID": 6,
+      "COLUMN_NAME": "SUB_COMMODITY_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 50,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_PRODUCTS",
+      "COLUMN_ID": 7,
+      "COLUMN_NAME": "CURR_SIZE_OF_PRODUCT",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "ROLE_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": "\"SMARTDISCOUNT\".\"ISEQ$$_76508\".nextval"
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "ROLE_CODE",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "ROLE_NAME",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 100,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "SHOP_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": "\"SMARTDISCOUNT\".\"ISEQ$$_76504\".nextval"
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "SHOP_CODE",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "SHOP_NAME",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 150,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "ADDRESS",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 300,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "PHONE",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "COLUMN_ID": 6,
+      "COLUMN_NAME": "STATUS",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 10,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": "'ACTIVE' "
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "COLUMN_ID": 7,
+      "COLUMN_NAME": "CREATED_AT",
+      "DATA_TYPE": "TIMESTAMP(6)",
+      "DATA_LENGTH": 11,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": 6,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": "CURRENT_TIMESTAMP "
+    },
+    {
+      "TABLE_NAME": "SDMS_STORES",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "STORE_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "USER_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": "\"SMARTDISCOUNT\".\"ISEQ$$_76512\".nextval"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "USERNAME",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 80,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "PASSWORD_HASH",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 255,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "FULL_NAME",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 150,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "EMAIL",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 150,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 6,
+      "COLUMN_NAME": "ROLE_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 7,
+      "COLUMN_NAME": "SHOP_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 8,
+      "COLUMN_NAME": "STATUS",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 10,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": "'ACTIVE' "
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 9,
+      "COLUMN_NAME": "FAILED_LOGIN_ATTEMPTS",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": "0 "
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 10,
+      "COLUMN_NAME": "LOCKED_UNTIL",
+      "DATA_TYPE": "TIMESTAMP(6)",
+      "DATA_LENGTH": 11,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": 6,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 11,
+      "COLUMN_NAME": "LAST_LOGIN_AT",
+      "DATA_TYPE": "TIMESTAMP(6)",
+      "DATA_LENGTH": 11,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": 6,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 12,
+      "COLUMN_NAME": "CREATED_AT",
+      "DATA_TYPE": "TIMESTAMP(6)",
+      "DATA_LENGTH": 11,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": 6,
+      "NULLABLE": "N",
+      "DATA_DEFAULT": "CURRENT_TIMESTAMP "
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "COLUMN_ID": 13,
+      "COLUMN_NAME": "UPDATED_AT",
+      "DATA_TYPE": "TIMESTAMP(6)",
+      "DATA_LENGTH": 11,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": 6,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ZERO_LINES_BACKUP",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "BASKET_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 15,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ZERO_LINES_BACKUP",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "PRODUCT_ID",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ZERO_LINES_BACKUP",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "QUANTITY",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 10,
+      "DATA_SCALE": 0,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ZERO_LINES_BACKUP",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "SALES_VALUE",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 12,
+      "DATA_SCALE": 2,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ZERO_LINES_BACKUP",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "RETAIL_DISC",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 12,
+      "DATA_SCALE": 2,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ZERO_LINES_BACKUP",
+      "COLUMN_ID": 6,
+      "COLUMN_NAME": "COUPON_DISC",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 12,
+      "DATA_SCALE": 2,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ZERO_LINES_BACKUP",
+      "COLUMN_ID": 7,
+      "COLUMN_NAME": "COUPON_MATCH_DISC",
+      "DATA_TYPE": "NUMBER",
+      "DATA_LENGTH": 22,
+      "DATA_PRECISION": 12,
+      "DATA_SCALE": 2,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_CAMPAIGN_DESC",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "DESCRIPTION",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 50,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_CAMPAIGN_DESC",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "CAMPAIGN",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_CAMPAIGN_DESC",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "START_DAY",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_CAMPAIGN_DESC",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "END_DAY",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_CAMPAIGN_TABLE",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "DESCRIPTION",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 50,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_CAMPAIGN_TABLE",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_CAMPAIGN_TABLE",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "CAMPAIGN",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_CAUSAL_DATA",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "PRODUCT_ID",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_CAUSAL_DATA",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "STORE_ID",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_CAUSAL_DATA",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "WEEK_NO",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_CAUSAL_DATA",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "DISPLAY",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_CAUSAL_DATA",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "MAILER",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_COUPON",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "COUPON_UPC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_COUPON",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "PRODUCT_ID",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_COUPON",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "CAMPAIGN",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_COUPON_REDEMPT",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_COUPON_REDEMPT",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "DAY",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_COUPON_REDEMPT",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "COUPON_UPC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_COUPON_REDEMPT",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "CAMPAIGN",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_HH_DEMOGRAPHIC",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "AGE_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 50,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_HH_DEMOGRAPHIC",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "MARITAL_STATUS_CODE",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_HH_DEMOGRAPHIC",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "INCOME_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 50,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_HH_DEMOGRAPHIC",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "HOMEOWNER_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 50,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_HH_DEMOGRAPHIC",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "HH_COMP_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 100,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_HH_DEMOGRAPHIC",
+      "COLUMN_ID": 6,
+      "COLUMN_NAME": "HOUSEHOLD_SIZE_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 50,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_HH_DEMOGRAPHIC",
+      "COLUMN_ID": 7,
+      "COLUMN_NAME": "KID_CATEGORY_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 50,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_HH_DEMOGRAPHIC",
+      "COLUMN_ID": 8,
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_PRODUCT",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "PRODUCT_ID",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_PRODUCT",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "MANUFACTURER",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_PRODUCT",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "DEPARTMENT",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 100,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_PRODUCT",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "BRAND",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 50,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_PRODUCT",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "COMMODITY_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 150,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_PRODUCT",
+      "COLUMN_ID": 6,
+      "COLUMN_NAME": "SUB_COMMODITY_DESC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 150,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_PRODUCT",
+      "COLUMN_ID": 7,
+      "COLUMN_NAME": "CURR_SIZE_OF_PRODUCT",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 100,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_TRANSACTION_DATA",
+      "COLUMN_ID": 1,
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_TRANSACTION_DATA",
+      "COLUMN_ID": 2,
+      "COLUMN_NAME": "BASKET_ID",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_TRANSACTION_DATA",
+      "COLUMN_ID": 3,
+      "COLUMN_NAME": "DAY",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_TRANSACTION_DATA",
+      "COLUMN_ID": 4,
+      "COLUMN_NAME": "PRODUCT_ID",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_TRANSACTION_DATA",
+      "COLUMN_ID": 5,
+      "COLUMN_NAME": "QUANTITY",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_TRANSACTION_DATA",
+      "COLUMN_ID": 6,
+      "COLUMN_NAME": "SALES_VALUE",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_TRANSACTION_DATA",
+      "COLUMN_ID": 7,
+      "COLUMN_NAME": "STORE_ID",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_TRANSACTION_DATA",
+      "COLUMN_ID": 8,
+      "COLUMN_NAME": "RETAIL_DISC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_TRANSACTION_DATA",
+      "COLUMN_ID": 9,
+      "COLUMN_NAME": "TRANS_TIME",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_TRANSACTION_DATA",
+      "COLUMN_ID": 10,
+      "COLUMN_NAME": "WEEK_NO",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_TRANSACTION_DATA",
+      "COLUMN_ID": 11,
+      "COLUMN_NAME": "COUPON_DISC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    },
+    {
+      "TABLE_NAME": "STG_TRANSACTION_DATA",
+      "COLUMN_ID": 12,
+      "COLUMN_NAME": "COUPON_MATCH_DISC",
+      "DATA_TYPE": "VARCHAR2",
+      "DATA_LENGTH": 30,
+      "DATA_PRECISION": null,
+      "DATA_SCALE": null,
+      "NULLABLE": "Y",
+      "DATA_DEFAULT": null
+    }
+  ],
+  "constraints": [
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "FK_SDMS_BASKET_HOUSEHOLD",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "SYS_C008570",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "FK_SDMS_BASKET_STORE",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "SYS_C008572",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "SYS_C008583",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"HOUSEHOLD_KEY\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "SYS_C008584",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"DAY\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "SYS_C008585",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"STORE_ID\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "SYS_C008586",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"WEEK_NO\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "SYS_C008587",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "CONSTRAINT_NAME": "FK_SDMS_LINE_BASKET",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "SYS_C008587",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "CONSTRAINT_NAME": "FK_SDMS_LINE_PRODUCT",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "SYS_C008571",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "CONSTRAINT_NAME": "PK_SDMS_BASKET_LINES",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGNS",
+      "CONSTRAINT_NAME": "CK_SDMS_CAMPAIGN_DAYS",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "END_DAY >= START_DAY"
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGNS",
+      "CONSTRAINT_NAME": "SYS_C008574",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "CONSTRAINT_NAME": "FK_SDMS_CH_CAMPAIGN",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "SYS_C008574",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "CONSTRAINT_NAME": "FK_SDMS_CH_HOUSEHOLD",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "SYS_C008570",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "CONSTRAINT_NAME": "PK_SDMS_CAMPAIGN_HH",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "CONSTRAINT_NAME": "FK_SDMS_CAUSAL_PRODUCT",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "SYS_C008571",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "CONSTRAINT_NAME": "FK_SDMS_CAUSAL_STORE",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "SYS_C008572",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "CONSTRAINT_NAME": "PK_SDMS_CAUSAL_PROMOTIONS",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "CONSTRAINT_NAME": "SYS_C008599",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"CAUSAL_PROMOTION_ID\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPONS",
+      "CONSTRAINT_NAME": "FK_SDMS_COUPON_CAMPAIGN",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "SYS_C008574",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPONS",
+      "CONSTRAINT_NAME": "PK_SDMS_COUPONS",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "CONSTRAINT_NAME": "FK_SDMS_CP_COUPON",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "PK_SDMS_COUPONS",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "CONSTRAINT_NAME": "FK_SDMS_CP_PRODUCT",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "SYS_C008571",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "CONSTRAINT_NAME": "PK_SDMS_COUPON_PRODUCTS",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "CONSTRAINT_NAME": "FK_SDMS_CR_COUPON",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "PK_SDMS_COUPONS",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "CONSTRAINT_NAME": "FK_SDMS_CR_HOUSEHOLD",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "SYS_C008570",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "CONSTRAINT_NAME": "PK_SDMS_COUPON_REDEMPTIONS",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "CONSTRAINT_NAME": "CK_SDMS_CUSTOMER_STATUS",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "STATUS IN ('ACTIVE','INACTIVE')"
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "CONSTRAINT_NAME": "PK_SDMS_CUSTOMERS",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "CONSTRAINT_NAME": "SYS_C008627",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"CUSTOMER_ID\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "CONSTRAINT_NAME": "SYS_C008628",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"FULL_NAME\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "CONSTRAINT_NAME": "SYS_C008629",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"STATUS\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "CONSTRAINT_NAME": "SYS_C008630",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"CREATED_AT\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_HOUSEHOLDS",
+      "CONSTRAINT_NAME": "SYS_C008570",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_PRODUCTS",
+      "CONSTRAINT_NAME": "SYS_C008571",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "CONSTRAINT_NAME": "PK_SDMS_ROLES",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "CONSTRAINT_NAME": "SYS_C008609",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"ROLE_ID\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "CONSTRAINT_NAME": "SYS_C008610",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"ROLE_CODE\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "CONSTRAINT_NAME": "SYS_C008611",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"ROLE_NAME\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "CONSTRAINT_NAME": "UQ_SDMS_ROLES_CODE",
+      "CONSTRAINT_TYPE": "U",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "CK_SDMS_SHOPS_STATUS",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "STATUS IN ('ACTIVE', 'INACTIVE')"
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "PK_SDMS_SHOPS",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "SYS_C008601",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"SHOP_ID\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "SYS_C008602",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"SHOP_CODE\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "SYS_C008603",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"SHOP_NAME\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "SYS_C008604",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"STATUS\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "SYS_C008605",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"CREATED_AT\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "UQ_SDMS_SHOPS_CODE",
+      "CONSTRAINT_TYPE": "U",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_STORES",
+      "CONSTRAINT_NAME": "SYS_C008572",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "CK_SDMS_USERS_FAILED",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "FAILED_LOGIN_ATTEMPTS >= 0"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "CK_SDMS_USERS_STATUS",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "STATUS IN ('ACTIVE', 'INACTIVE', 'LOCKED')"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "FK_SDMS_USERS_ROLE",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "PK_SDMS_ROLES",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "FK_SDMS_USERS_SHOP",
+      "CONSTRAINT_TYPE": "R",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": "SMARTDISCOUNT",
+      "R_CONSTRAINT_NAME": "PK_SDMS_SHOPS",
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "PK_SDMS_USERS",
+      "CONSTRAINT_TYPE": "P",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008614",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"USER_ID\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008615",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"USERNAME\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008616",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"PASSWORD_HASH\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008617",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"FULL_NAME\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008618",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"ROLE_ID\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008619",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"STATUS\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008620",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"FAILED_LOGIN_ATTEMPTS\" IS NOT NULL"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008621",
+      "CONSTRAINT_TYPE": "C",
+      "STATUS": "ENABLED",
+      "VALIDATED": "VALIDATED",
+      "R_OWNER": null,
+      "R_CONSTRAINT_NAME": null,
+      "SEARCH_CONDITION": "\"CREATED_AT\" IS NOT NULL"
+    }
+  ],
+  "constraintColumns": [
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "FK_SDMS_BASKET_HOUSEHOLD",
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "FK_SDMS_BASKET_STORE",
+      "COLUMN_NAME": "STORE_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "SYS_C008583",
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "SYS_C008584",
+      "COLUMN_NAME": "DAY",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "SYS_C008585",
+      "COLUMN_NAME": "STORE_ID",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "SYS_C008586",
+      "COLUMN_NAME": "WEEK_NO",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "CONSTRAINT_NAME": "SYS_C008587",
+      "COLUMN_NAME": "BASKET_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "CONSTRAINT_NAME": "FK_SDMS_LINE_BASKET",
+      "COLUMN_NAME": "BASKET_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "CONSTRAINT_NAME": "FK_SDMS_LINE_PRODUCT",
+      "COLUMN_NAME": "PRODUCT_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "CONSTRAINT_NAME": "PK_SDMS_BASKET_LINES",
+      "COLUMN_NAME": "BASKET_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "CONSTRAINT_NAME": "PK_SDMS_BASKET_LINES",
+      "COLUMN_NAME": "PRODUCT_ID",
+      "POSITION": 2
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGNS",
+      "CONSTRAINT_NAME": "CK_SDMS_CAMPAIGN_DAYS",
+      "COLUMN_NAME": "START_DAY",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGNS",
+      "CONSTRAINT_NAME": "CK_SDMS_CAMPAIGN_DAYS",
+      "COLUMN_NAME": "END_DAY",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGNS",
+      "CONSTRAINT_NAME": "SYS_C008574",
+      "COLUMN_NAME": "CAMPAIGN",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "CONSTRAINT_NAME": "FK_SDMS_CH_CAMPAIGN",
+      "COLUMN_NAME": "CAMPAIGN",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "CONSTRAINT_NAME": "FK_SDMS_CH_HOUSEHOLD",
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "CONSTRAINT_NAME": "PK_SDMS_CAMPAIGN_HH",
+      "COLUMN_NAME": "CAMPAIGN",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "CONSTRAINT_NAME": "PK_SDMS_CAMPAIGN_HH",
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "POSITION": 2
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "CONSTRAINT_NAME": "FK_SDMS_CAUSAL_PRODUCT",
+      "COLUMN_NAME": "PRODUCT_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "CONSTRAINT_NAME": "FK_SDMS_CAUSAL_STORE",
+      "COLUMN_NAME": "STORE_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "CONSTRAINT_NAME": "PK_SDMS_CAUSAL_PROMOTIONS",
+      "COLUMN_NAME": "CAUSAL_PROMOTION_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "CONSTRAINT_NAME": "SYS_C008599",
+      "COLUMN_NAME": "CAUSAL_PROMOTION_ID",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPONS",
+      "CONSTRAINT_NAME": "FK_SDMS_COUPON_CAMPAIGN",
+      "COLUMN_NAME": "CAMPAIGN",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPONS",
+      "CONSTRAINT_NAME": "PK_SDMS_COUPONS",
+      "COLUMN_NAME": "COUPON_UPC",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPONS",
+      "CONSTRAINT_NAME": "PK_SDMS_COUPONS",
+      "COLUMN_NAME": "CAMPAIGN",
+      "POSITION": 2
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "CONSTRAINT_NAME": "FK_SDMS_CP_COUPON",
+      "COLUMN_NAME": "COUPON_UPC",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "CONSTRAINT_NAME": "FK_SDMS_CP_COUPON",
+      "COLUMN_NAME": "CAMPAIGN",
+      "POSITION": 2
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "CONSTRAINT_NAME": "FK_SDMS_CP_PRODUCT",
+      "COLUMN_NAME": "PRODUCT_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "CONSTRAINT_NAME": "PK_SDMS_COUPON_PRODUCTS",
+      "COLUMN_NAME": "COUPON_UPC",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "CONSTRAINT_NAME": "PK_SDMS_COUPON_PRODUCTS",
+      "COLUMN_NAME": "CAMPAIGN",
+      "POSITION": 2
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "CONSTRAINT_NAME": "PK_SDMS_COUPON_PRODUCTS",
+      "COLUMN_NAME": "PRODUCT_ID",
+      "POSITION": 3
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "CONSTRAINT_NAME": "FK_SDMS_CR_COUPON",
+      "COLUMN_NAME": "COUPON_UPC",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "CONSTRAINT_NAME": "FK_SDMS_CR_COUPON",
+      "COLUMN_NAME": "CAMPAIGN",
+      "POSITION": 2
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "CONSTRAINT_NAME": "FK_SDMS_CR_HOUSEHOLD",
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "CONSTRAINT_NAME": "PK_SDMS_COUPON_REDEMPTIONS",
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "CONSTRAINT_NAME": "PK_SDMS_COUPON_REDEMPTIONS",
+      "COLUMN_NAME": "DAY",
+      "POSITION": 2
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "CONSTRAINT_NAME": "PK_SDMS_COUPON_REDEMPTIONS",
+      "COLUMN_NAME": "COUPON_UPC",
+      "POSITION": 3
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "CONSTRAINT_NAME": "PK_SDMS_COUPON_REDEMPTIONS",
+      "COLUMN_NAME": "CAMPAIGN",
+      "POSITION": 4
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "CONSTRAINT_NAME": "CK_SDMS_CUSTOMER_STATUS",
+      "COLUMN_NAME": "STATUS",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "CONSTRAINT_NAME": "PK_SDMS_CUSTOMERS",
+      "COLUMN_NAME": "CUSTOMER_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "CONSTRAINT_NAME": "SYS_C008627",
+      "COLUMN_NAME": "CUSTOMER_ID",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "CONSTRAINT_NAME": "SYS_C008628",
+      "COLUMN_NAME": "FULL_NAME",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "CONSTRAINT_NAME": "SYS_C008629",
+      "COLUMN_NAME": "STATUS",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "CONSTRAINT_NAME": "SYS_C008630",
+      "COLUMN_NAME": "CREATED_AT",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_HOUSEHOLDS",
+      "CONSTRAINT_NAME": "SYS_C008570",
+      "COLUMN_NAME": "HOUSEHOLD_KEY",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_PRODUCTS",
+      "CONSTRAINT_NAME": "SYS_C008571",
+      "COLUMN_NAME": "PRODUCT_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "CONSTRAINT_NAME": "PK_SDMS_ROLES",
+      "COLUMN_NAME": "ROLE_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "CONSTRAINT_NAME": "SYS_C008609",
+      "COLUMN_NAME": "ROLE_ID",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "CONSTRAINT_NAME": "SYS_C008610",
+      "COLUMN_NAME": "ROLE_CODE",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "CONSTRAINT_NAME": "SYS_C008611",
+      "COLUMN_NAME": "ROLE_NAME",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "CONSTRAINT_NAME": "UQ_SDMS_ROLES_CODE",
+      "COLUMN_NAME": "ROLE_CODE",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "CK_SDMS_SHOPS_STATUS",
+      "COLUMN_NAME": "STATUS",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "PK_SDMS_SHOPS",
+      "COLUMN_NAME": "SHOP_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "SYS_C008601",
+      "COLUMN_NAME": "SHOP_ID",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "SYS_C008602",
+      "COLUMN_NAME": "SHOP_CODE",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "SYS_C008603",
+      "COLUMN_NAME": "SHOP_NAME",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "SYS_C008604",
+      "COLUMN_NAME": "STATUS",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "SYS_C008605",
+      "COLUMN_NAME": "CREATED_AT",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "CONSTRAINT_NAME": "UQ_SDMS_SHOPS_CODE",
+      "COLUMN_NAME": "SHOP_CODE",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_STORES",
+      "CONSTRAINT_NAME": "SYS_C008572",
+      "COLUMN_NAME": "STORE_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "CK_SDMS_USERS_FAILED",
+      "COLUMN_NAME": "FAILED_LOGIN_ATTEMPTS",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "CK_SDMS_USERS_STATUS",
+      "COLUMN_NAME": "STATUS",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "FK_SDMS_USERS_ROLE",
+      "COLUMN_NAME": "ROLE_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "FK_SDMS_USERS_SHOP",
+      "COLUMN_NAME": "SHOP_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "PK_SDMS_USERS",
+      "COLUMN_NAME": "USER_ID",
+      "POSITION": 1
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008614",
+      "COLUMN_NAME": "USER_ID",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008615",
+      "COLUMN_NAME": "USERNAME",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008616",
+      "COLUMN_NAME": "PASSWORD_HASH",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008617",
+      "COLUMN_NAME": "FULL_NAME",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008618",
+      "COLUMN_NAME": "ROLE_ID",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008619",
+      "COLUMN_NAME": "STATUS",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008620",
+      "COLUMN_NAME": "FAILED_LOGIN_ATTEMPTS",
+      "POSITION": null
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "CONSTRAINT_NAME": "SYS_C008621",
+      "COLUMN_NAME": "CREATED_AT",
+      "POSITION": null
+    }
+  ],
+  "indexes": [
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "INDEX_NAME": "IDX_BASKETS_HOUSEHOLD",
+      "UNIQUENESS": "NONUNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "INDEX_NAME": "IDX_BASKETS_STORE",
+      "UNIQUENESS": "NONUNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKETS",
+      "INDEX_NAME": "SYS_C008587",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "INDEX_NAME": "IDX_BASKET_LINES_PRODUCT",
+      "UNIQUENESS": "NONUNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_BASKET_LINES",
+      "INDEX_NAME": "PK_SDMS_BASKET_LINES",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGNS",
+      "INDEX_NAME": "SYS_C008574",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "INDEX_NAME": "IDX_CAMPAIGN_HH_HOUSEHOLD",
+      "UNIQUENESS": "NONUNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_CAMPAIGN_HOUSEHOLDS",
+      "INDEX_NAME": "PK_SDMS_CAMPAIGN_HH",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "INDEX_NAME": "IDX_CAUSAL_STORE",
+      "UNIQUENESS": "NONUNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_CAUSAL_PROMOTIONS",
+      "INDEX_NAME": "PK_SDMS_CAUSAL_PROMOTIONS",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPONS",
+      "INDEX_NAME": "IDX_COUPONS_CAMPAIGN",
+      "UNIQUENESS": "NONUNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPONS",
+      "INDEX_NAME": "PK_SDMS_COUPONS",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "INDEX_NAME": "IDX_COUPON_PRODUCTS_PRODUCT",
+      "UNIQUENESS": "NONUNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_PRODUCTS",
+      "INDEX_NAME": "PK_SDMS_COUPON_PRODUCTS",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "INDEX_NAME": "IDX_COUPON_REDEMPTIONS_COUPON",
+      "UNIQUENESS": "NONUNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_COUPON_REDEMPTIONS",
+      "INDEX_NAME": "PK_SDMS_COUPON_REDEMPTIONS",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "INDEX_NAME": "IX_SDMS_CUSTOMERS_NAME",
+      "UNIQUENESS": "NONUNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "INDEX_NAME": "IX_SDMS_CUSTOMERS_PHONE",
+      "UNIQUENESS": "NONUNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_CUSTOMERS",
+      "INDEX_NAME": "PK_SDMS_CUSTOMERS",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_HOUSEHOLDS",
+      "INDEX_NAME": "SYS_C008570",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_PRODUCTS",
+      "INDEX_NAME": "SYS_C008571",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "INDEX_NAME": "PK_SDMS_ROLES",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_ROLES",
+      "INDEX_NAME": "UQ_SDMS_ROLES_CODE",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "INDEX_NAME": "PK_SDMS_SHOPS",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_SHOPS",
+      "INDEX_NAME": "UQ_SDMS_SHOPS_CODE",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_STORES",
+      "INDEX_NAME": "SYS_C008572",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "INDEX_NAME": "IX_SDMS_USERS_ROLE",
+      "UNIQUENESS": "NONUNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "INDEX_NAME": "IX_SDMS_USERS_SHOP",
+      "UNIQUENESS": "NONUNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "INDEX_NAME": "PK_SDMS_USERS",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    },
+    {
+      "TABLE_NAME": "SDMS_USERS",
+      "INDEX_NAME": "UX_SDMS_USERS_USERNAME",
+      "UNIQUENESS": "UNIQUE",
+      "STATUS": "VALID"
+    }
+  ],
+  "sequences": [
+    {
+      "SEQUENCE_NAME": "ISEQ$$_76504",
+      "MIN_VALUE": 1,
+      "MAX_VALUE": 1e+28,
+      "INCREMENT_BY": 1,
+      "CACHE_SIZE": 20,
+      "CYCLE_FLAG": "N",
+      "ORDER_FLAG": "N"
+    },
+    {
+      "SEQUENCE_NAME": "ISEQ$$_76508",
+      "MIN_VALUE": 1,
+      "MAX_VALUE": 1e+28,
+      "INCREMENT_BY": 1,
+      "CACHE_SIZE": 20,
+      "CYCLE_FLAG": "N",
+      "ORDER_FLAG": "N"
+    },
+    {
+      "SEQUENCE_NAME": "ISEQ$$_76512",
+      "MIN_VALUE": 1,
+      "MAX_VALUE": 1e+28,
+      "INCREMENT_BY": 1,
+      "CACHE_SIZE": 20,
+      "CYCLE_FLAG": "N",
+      "ORDER_FLAG": "N"
+    },
+    {
+      "SEQUENCE_NAME": "SEQ_CAUSAL_PROMOTION_ID",
+      "MIN_VALUE": 1,
+      "MAX_VALUE": 1e+28,
+      "INCREMENT_BY": 1,
+      "CACHE_SIZE": 0,
+      "CYCLE_FLAG": "N",
+      "ORDER_FLAG": "N"
+    },
+    {
+      "SEQUENCE_NAME": "SEQ_SDMS_CUSTOMERS",
+      "MIN_VALUE": 1,
+      "MAX_VALUE": 1e+28,
+      "INCREMENT_BY": 1,
+      "CACHE_SIZE": 100,
+      "CYCLE_FLAG": "N",
+      "ORDER_FLAG": "N"
+    }
+  ],
+  "relevantSessionPrivileges": [
+    "ALTER ANY TABLE",
+    "CREATE ANY TABLE",
+    "CREATE PROCEDURE",
+    "CREATE SEQUENCE",
+    "CREATE SESSION",
+    "CREATE TABLE",
+    "CREATE TRIGGER",
+    "CREATE TYPE",
+    "CREATE VIEW",
+    "DELETE ANY TABLE",
+    "DROP ANY TABLE",
+    "INSERT ANY TABLE",
+    "SELECT ANY TABLE",
+    "UNLIMITED TABLESPACE",
+    "UPDATE ANY TABLE"
+  ],
+  "errors": [
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "SEQUENCE": 1,
+      "LINE": 1,
+      "POSITION": 14,
+      "TEXT": "PLS-00201: identifier 'PKG_SDMS_SALES' must be declared"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "SEQUENCE": 2,
+      "LINE": 1,
+      "POSITION": 14,
+      "TEXT": "PLS-00304: cannot compile body of 'PKG_SDMS_SALES' without its specification"
+    },
+    {
+      "NAME": "PKG_SDMS_SALES",
+      "TYPE": "PACKAGE BODY",
+      "SEQUENCE": 3,
+      "LINE": 0,
+      "POSITION": 0,
+      "TEXT": "PL/SQL: Compilation unit analysis terminated"
+    }
+  ],
+  "existingShops": [
+    {
+      "SHOP_ID": 6,
+      "STATUS": "ACTIVE"
+    },
+    {
+      "SHOP_ID": 21,
+      "STATUS": "ACTIVE"
+    },
+    {
+      "SHOP_ID": 22,
+      "STATUS": "ACTIVE"
+    },
+    {
+      "SHOP_ID": 23,
+      "STATUS": "ACTIVE"
+    }
+  ],
+  "existingUsers": [
+    {
+      "USER_ID": 1,
+      "ROLE_CODE": "CENTRAL_ADMIN",
+      "SHOP_ID": null,
+      "STATUS": "ACTIVE"
+    },
+    {
+      "USER_ID": 41,
+      "ROLE_CODE": "SHOP_MANAGER",
+      "SHOP_ID": 6,
+      "STATUS": "ACTIVE"
+    },
+    {
+      "USER_ID": 42,
+      "ROLE_CODE": "CASHIER",
+      "SHOP_ID": 6,
+      "STATUS": "ACTIVE"
+    }
+  ],
+  "existingCustomerCount": 5943
+}
